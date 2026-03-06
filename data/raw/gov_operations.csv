@@ -1,0 +1,2001 @@
+record_id,service_line,region,status,priority,days_open,sla_days,sla_breach
+REC00000,Inspections,East,In Progress,Medium,23,8,True
+REC00001,Licensing,West,In Progress,Low,22,9,True
+REC00002,Grant Administration,Central,Pending,Low,26,6,True
+REC00003,Licensing,Central,In Progress,Critical,33,3,True
+REC00004,Licensing,Central,Pending,High,11,13,False
+REC00005,Citizen Feedback,East,In Progress,Medium,10,10,False
+REC00006,Grant Administration,West,Open,Medium,25,12,True
+REC00007,Grant Administration,South,Pending,Medium,37,6,True
+REC00008,Grant Administration,South,Closed,Medium,48,5,True
+REC00009,Licensing,East,Open,Medium,43,9,True
+REC00010,Inspections,Central,Pending,Low,53,4,True
+REC00011,Grant Administration,North,Pending,Low,38,10,True
+REC00012,Programme Support,East,Closed,Low,41,8,True
+REC00013,Licensing,East,Pending,High,45,9,True
+REC00014,Citizen Feedback,West,In Progress,Critical,24,7,True
+REC00015,Inspections,South,Closed,Medium,40,11,True
+REC00016,Programme Support,East,Open,High,46,7,True
+REC00017,Programme Support,East,Open,Medium,56,13,True
+REC00018,Citizen Feedback,Central,In Progress,Low,33,7,True
+REC00019,Inspections,Central,Open,High,17,5,True
+REC00020,Licensing,North,Pending,Low,24,13,True
+REC00021,Case Management,West,Pending,Medium,37,3,True
+REC00022,Inspections,North,In Progress,Medium,57,4,True
+REC00023,Citizen Feedback,Central,Open,Critical,2,10,False
+REC00024,Programme Support,South,Open,Medium,32,3,True
+REC00025,Licensing,Central,In Progress,Low,57,9,True
+REC00026,Inspections,West,Closed,Medium,24,7,True
+REC00027,Case Management,Central,Open,Critical,9,5,True
+REC00028,Case Management,West,Closed,Critical,4,13,False
+REC00029,Grant Administration,West,Open,Low,17,9,True
+REC00030,Grant Administration,West,Open,High,17,11,True
+REC00031,Citizen Feedback,West,Open,Medium,53,4,True
+REC00032,Inspections,West,Open,Critical,50,10,True
+REC00033,Inspections,South,Pending,Medium,48,11,True
+REC00034,Programme Support,North,Closed,Medium,30,13,True
+REC00035,Programme Support,East,Closed,High,40,5,True
+REC00036,Programme Support,North,Open,Critical,58,4,True
+REC00037,Grant Administration,West,Open,Medium,11,9,True
+REC00038,Inspections,South,Closed,Critical,21,7,True
+REC00039,Inspections,Central,Pending,Low,21,7,True
+REC00040,Case Management,South,In Progress,Low,18,12,True
+REC00041,Grant Administration,West,In Progress,Medium,55,7,True
+REC00042,Licensing,South,Closed,Critical,29,6,True
+REC00043,Grant Administration,South,Open,Medium,24,7,True
+REC00044,Licensing,West,Open,Critical,10,6,True
+REC00045,Case Management,South,Pending,Critical,45,8,True
+REC00046,Citizen Feedback,East,In Progress,High,17,6,True
+REC00047,Inspections,East,Pending,High,18,4,True
+REC00048,Case Management,South,In Progress,High,42,11,True
+REC00049,Inspections,Central,Closed,Medium,48,4,True
+REC00050,Programme Support,West,In Progress,High,20,11,True
+REC00051,Citizen Feedback,East,Pending,High,37,12,True
+REC00052,Citizen Feedback,Central,Pending,Low,45,8,True
+REC00053,Case Management,South,Pending,Critical,18,11,True
+REC00054,Citizen Feedback,Central,Closed,Critical,17,11,True
+REC00055,Licensing,North,In Progress,High,9,5,True
+REC00056,Citizen Feedback,East,In Progress,Critical,14,3,True
+REC00057,Inspections,South,Pending,Low,49,3,True
+REC00058,Inspections,West,In Progress,Low,29,5,True
+REC00059,Inspections,South,Open,High,31,7,True
+REC00060,Inspections,West,Open,Low,4,5,False
+REC00061,Licensing,South,Open,Critical,18,11,True
+REC00062,Grant Administration,Central,In Progress,Medium,59,11,True
+REC00063,Programme Support,Central,Closed,Critical,20,5,True
+REC00064,Case Management,Central,Closed,Medium,56,5,True
+REC00065,Inspections,North,Closed,High,56,7,True
+REC00066,Citizen Feedback,West,Closed,Medium,47,4,True
+REC00067,Inspections,Central,Open,Low,43,8,True
+REC00068,Citizen Feedback,North,Open,Critical,44,9,True
+REC00069,Programme Support,West,Pending,Medium,9,11,False
+REC00070,Programme Support,South,In Progress,Critical,13,8,True
+REC00071,Programme Support,North,In Progress,High,15,5,True
+REC00072,Citizen Feedback,East,Closed,High,27,7,True
+REC00073,Inspections,North,Open,Low,15,6,True
+REC00074,Programme Support,North,Closed,High,28,7,True
+REC00075,Licensing,West,Pending,Medium,37,10,True
+REC00076,Citizen Feedback,South,In Progress,High,55,10,True
+REC00077,Citizen Feedback,East,In Progress,Low,19,8,True
+REC00078,Inspections,Central,Closed,Critical,26,3,True
+REC00079,Citizen Feedback,Central,Pending,Critical,52,10,True
+REC00080,Citizen Feedback,North,In Progress,High,26,10,True
+REC00081,Programme Support,West,Pending,Medium,25,4,True
+REC00082,Inspections,West,Pending,Low,26,6,True
+REC00083,Programme Support,Central,Closed,Medium,26,4,True
+REC00084,Programme Support,East,Open,Low,46,6,True
+REC00085,Inspections,South,Closed,High,28,12,True
+REC00086,Case Management,East,Open,Low,49,9,True
+REC00087,Programme Support,South,Pending,Low,18,11,True
+REC00088,Licensing,Central,Open,High,32,10,True
+REC00089,Licensing,South,Pending,Medium,53,11,True
+REC00090,Citizen Feedback,West,In Progress,High,3,10,False
+REC00091,Licensing,North,In Progress,Low,2,4,False
+REC00092,Citizen Feedback,North,In Progress,High,33,9,True
+REC00093,Case Management,Central,Closed,Low,42,4,True
+REC00094,Inspections,West,Closed,High,19,13,True
+REC00095,Inspections,East,Pending,Critical,17,4,True
+REC00096,Inspections,West,In Progress,Critical,44,6,True
+REC00097,Licensing,North,Closed,High,33,3,True
+REC00098,Case Management,North,In Progress,Medium,12,7,True
+REC00099,Licensing,West,Closed,Low,49,8,True
+REC00100,Licensing,West,Open,Critical,56,11,True
+REC00101,Case Management,North,Open,Medium,3,12,False
+REC00102,Case Management,East,In Progress,Low,43,10,True
+REC00103,Case Management,Central,Pending,Critical,49,4,True
+REC00104,Case Management,Central,Closed,Critical,55,3,True
+REC00105,Inspections,West,Closed,High,26,4,True
+REC00106,Grant Administration,Central,Open,Low,35,9,True
+REC00107,Grant Administration,North,Open,Medium,8,6,True
+REC00108,Case Management,North,Pending,Medium,52,12,True
+REC00109,Grant Administration,West,Pending,Medium,36,7,True
+REC00110,Grant Administration,West,Pending,Low,53,9,True
+REC00111,Case Management,West,In Progress,Medium,54,5,True
+REC00112,Grant Administration,East,Open,Medium,7,12,False
+REC00113,Licensing,Central,In Progress,Medium,46,4,True
+REC00114,Citizen Feedback,West,Open,High,46,9,True
+REC00115,Citizen Feedback,South,Open,High,36,7,True
+REC00116,Case Management,South,Closed,Low,16,3,True
+REC00117,Inspections,North,Open,Low,24,3,True
+REC00118,Case Management,Central,Open,Medium,54,11,True
+REC00119,Inspections,West,In Progress,High,1,7,False
+REC00120,Citizen Feedback,South,Open,Critical,49,3,True
+REC00121,Case Management,Central,In Progress,Critical,25,9,True
+REC00122,Programme Support,North,Pending,Medium,10,11,False
+REC00123,Licensing,East,Open,Medium,54,13,True
+REC00124,Grant Administration,Central,Open,High,16,3,True
+REC00125,Inspections,Central,In Progress,High,16,12,True
+REC00126,Programme Support,East,Pending,High,58,6,True
+REC00127,Grant Administration,Central,Closed,Low,8,5,True
+REC00128,Grant Administration,North,Pending,Low,29,7,True
+REC00129,Case Management,North,In Progress,Medium,39,9,True
+REC00130,Grant Administration,East,Pending,Low,28,10,True
+REC00131,Licensing,West,In Progress,High,6,4,True
+REC00132,Programme Support,South,In Progress,High,16,9,True
+REC00133,Grant Administration,West,Closed,Low,20,3,True
+REC00134,Case Management,Central,Open,Critical,16,9,True
+REC00135,Licensing,South,In Progress,Medium,7,10,False
+REC00136,Citizen Feedback,East,In Progress,Critical,41,4,True
+REC00137,Programme Support,East,Closed,Medium,14,11,True
+REC00138,Grant Administration,South,In Progress,Critical,43,3,True
+REC00139,Case Management,North,Open,Low,26,8,True
+REC00140,Citizen Feedback,South,Closed,Medium,26,3,True
+REC00141,Citizen Feedback,Central,Open,Medium,14,5,True
+REC00142,Inspections,North,Open,Medium,7,13,False
+REC00143,Licensing,East,Closed,High,33,8,True
+REC00144,Grant Administration,South,In Progress,High,26,5,True
+REC00145,Case Management,West,Open,Critical,57,10,True
+REC00146,Inspections,West,Open,Low,45,7,True
+REC00147,Licensing,Central,Open,High,20,4,True
+REC00148,Inspections,West,Open,Medium,3,6,False
+REC00149,Programme Support,South,Closed,High,52,11,True
+REC00150,Licensing,South,Closed,Low,4,6,False
+REC00151,Licensing,West,Pending,High,26,12,True
+REC00152,Grant Administration,South,Pending,Medium,11,12,False
+REC00153,Licensing,Central,Open,Critical,2,10,False
+REC00154,Inspections,North,In Progress,Medium,14,7,True
+REC00155,Licensing,Central,Open,Low,44,13,True
+REC00156,Grant Administration,Central,In Progress,Critical,30,13,True
+REC00157,Grant Administration,South,Open,High,49,12,True
+REC00158,Programme Support,North,Pending,High,12,3,True
+REC00159,Inspections,South,Pending,High,26,9,True
+REC00160,Citizen Feedback,East,In Progress,Critical,44,5,True
+REC00161,Citizen Feedback,South,Open,Medium,33,12,True
+REC00162,Licensing,South,In Progress,Critical,13,10,True
+REC00163,Programme Support,South,Pending,Critical,14,5,True
+REC00164,Case Management,North,Open,Low,24,3,True
+REC00165,Licensing,South,Open,Critical,34,7,True
+REC00166,Programme Support,North,In Progress,High,44,4,True
+REC00167,Inspections,West,Closed,Medium,26,13,True
+REC00168,Inspections,East,In Progress,Medium,21,6,True
+REC00169,Inspections,North,Pending,Medium,28,3,True
+REC00170,Inspections,West,Pending,High,48,11,True
+REC00171,Inspections,North,Pending,High,36,8,True
+REC00172,Programme Support,North,Pending,High,40,10,True
+REC00173,Programme Support,East,Pending,High,2,13,False
+REC00174,Grant Administration,Central,Closed,High,42,6,True
+REC00175,Citizen Feedback,Central,Open,Critical,9,11,False
+REC00176,Inspections,North,In Progress,High,23,4,True
+REC00177,Case Management,South,In Progress,High,15,11,True
+REC00178,Programme Support,West,Pending,High,13,7,True
+REC00179,Case Management,South,In Progress,High,23,8,True
+REC00180,Case Management,South,Pending,Medium,17,5,True
+REC00181,Case Management,North,Closed,High,48,6,True
+REC00182,Grant Administration,North,Closed,Critical,2,8,False
+REC00183,Programme Support,North,Open,Critical,20,9,True
+REC00184,Case Management,North,Closed,Critical,20,3,True
+REC00185,Inspections,Central,Closed,Low,59,9,True
+REC00186,Licensing,North,Open,Medium,46,3,True
+REC00187,Case Management,Central,In Progress,High,3,7,False
+REC00188,Grant Administration,Central,Pending,Low,55,8,True
+REC00189,Programme Support,North,Pending,High,12,4,True
+REC00190,Grant Administration,East,In Progress,Low,40,12,True
+REC00191,Case Management,West,Open,Low,2,11,False
+REC00192,Programme Support,South,In Progress,Critical,36,12,True
+REC00193,Licensing,Central,Closed,Critical,14,8,True
+REC00194,Case Management,West,Open,Low,16,9,True
+REC00195,Grant Administration,East,Open,Critical,19,12,True
+REC00196,Citizen Feedback,South,Open,Low,34,10,True
+REC00197,Inspections,South,Pending,Medium,44,13,True
+REC00198,Grant Administration,Central,In Progress,Critical,46,12,True
+REC00199,Programme Support,North,Open,Critical,6,3,True
+REC00200,Case Management,East,Open,Critical,13,10,True
+REC00201,Inspections,Central,Open,Medium,36,6,True
+REC00202,Case Management,East,In Progress,Low,22,12,True
+REC00203,Programme Support,North,Pending,High,18,10,True
+REC00204,Case Management,North,Closed,Critical,12,8,True
+REC00205,Citizen Feedback,Central,Pending,Low,52,13,True
+REC00206,Inspections,North,Open,Medium,59,11,True
+REC00207,Inspections,West,Pending,High,54,13,True
+REC00208,Programme Support,South,Pending,Critical,30,6,True
+REC00209,Citizen Feedback,Central,Closed,Medium,53,4,True
+REC00210,Grant Administration,East,In Progress,Medium,51,4,True
+REC00211,Case Management,West,In Progress,High,40,7,True
+REC00212,Licensing,Central,Pending,Low,7,12,False
+REC00213,Case Management,North,Pending,Critical,32,11,True
+REC00214,Case Management,North,In Progress,Critical,48,5,True
+REC00215,Grant Administration,North,In Progress,Low,19,10,True
+REC00216,Case Management,North,Closed,Low,6,6,False
+REC00217,Citizen Feedback,East,Open,Low,20,8,True
+REC00218,Citizen Feedback,West,Pending,High,27,12,True
+REC00219,Inspections,South,In Progress,High,53,8,True
+REC00220,Programme Support,East,Pending,Critical,43,5,True
+REC00221,Licensing,East,Pending,High,37,7,True
+REC00222,Case Management,South,In Progress,Medium,48,5,True
+REC00223,Case Management,South,Closed,Critical,7,13,False
+REC00224,Grant Administration,North,Pending,High,59,13,True
+REC00225,Programme Support,East,Closed,Low,5,3,True
+REC00226,Citizen Feedback,Central,In Progress,Medium,11,9,True
+REC00227,Licensing,South,Open,Low,15,6,True
+REC00228,Inspections,South,Open,Critical,3,9,False
+REC00229,Citizen Feedback,West,Pending,Low,58,5,True
+REC00230,Programme Support,Central,In Progress,High,5,13,False
+REC00231,Inspections,Central,Closed,High,23,7,True
+REC00232,Grant Administration,South,Pending,Critical,53,7,True
+REC00233,Grant Administration,North,In Progress,Low,37,4,True
+REC00234,Case Management,West,In Progress,Critical,9,13,False
+REC00235,Programme Support,Central,Closed,Low,15,12,True
+REC00236,Licensing,South,Pending,Medium,3,4,False
+REC00237,Inspections,Central,In Progress,High,29,6,True
+REC00238,Citizen Feedback,West,In Progress,Critical,6,6,False
+REC00239,Programme Support,West,In Progress,Medium,17,6,True
+REC00240,Programme Support,East,Closed,Medium,26,8,True
+REC00241,Grant Administration,South,Pending,Critical,21,4,True
+REC00242,Case Management,West,Pending,Critical,8,8,False
+REC00243,Case Management,East,Pending,Medium,21,9,True
+REC00244,Inspections,East,Pending,Low,57,13,True
+REC00245,Grant Administration,Central,Open,Medium,11,12,False
+REC00246,Programme Support,Central,Open,Critical,38,5,True
+REC00247,Licensing,East,Pending,Medium,8,13,False
+REC00248,Grant Administration,Central,Closed,Low,42,10,True
+REC00249,Inspections,West,Open,High,24,4,True
+REC00250,Inspections,North,In Progress,High,35,13,True
+REC00251,Grant Administration,West,Open,Medium,55,10,True
+REC00252,Inspections,East,In Progress,Low,14,13,True
+REC00253,Grant Administration,East,Pending,High,55,7,True
+REC00254,Citizen Feedback,West,Open,Medium,14,4,True
+REC00255,Grant Administration,Central,Closed,Medium,10,9,True
+REC00256,Grant Administration,Central,Open,Low,12,4,True
+REC00257,Inspections,East,Open,Critical,38,8,True
+REC00258,Inspections,South,Open,Medium,44,12,True
+REC00259,Case Management,Central,Pending,Critical,55,5,True
+REC00260,Case Management,West,Closed,Critical,46,11,True
+REC00261,Citizen Feedback,Central,Open,High,34,5,True
+REC00262,Case Management,West,Closed,Critical,41,13,True
+REC00263,Grant Administration,East,Pending,Low,10,5,True
+REC00264,Inspections,Central,In Progress,High,58,7,True
+REC00265,Case Management,West,Open,High,17,9,True
+REC00266,Case Management,East,Closed,High,17,10,True
+REC00267,Citizen Feedback,South,Closed,Medium,3,13,False
+REC00268,Programme Support,West,Pending,Medium,31,9,True
+REC00269,Citizen Feedback,South,Open,Critical,51,11,True
+REC00270,Grant Administration,South,In Progress,High,1,7,False
+REC00271,Inspections,North,Closed,High,12,12,False
+REC00272,Citizen Feedback,Central,Open,Low,39,13,True
+REC00273,Case Management,West,In Progress,Critical,4,5,False
+REC00274,Inspections,South,Closed,Low,42,8,True
+REC00275,Inspections,North,Closed,Critical,13,7,True
+REC00276,Case Management,East,In Progress,Critical,34,6,True
+REC00277,Citizen Feedback,West,In Progress,Medium,42,4,True
+REC00278,Case Management,South,Pending,Medium,21,9,True
+REC00279,Programme Support,Central,Open,Low,22,7,True
+REC00280,Inspections,North,Open,Critical,57,6,True
+REC00281,Licensing,South,Pending,High,4,10,False
+REC00282,Licensing,Central,Closed,Medium,18,11,True
+REC00283,Grant Administration,South,In Progress,High,5,11,False
+REC00284,Case Management,West,In Progress,Low,19,5,True
+REC00285,Case Management,West,In Progress,Medium,2,5,False
+REC00286,Grant Administration,West,Closed,Medium,12,7,True
+REC00287,Grant Administration,North,In Progress,Critical,17,7,True
+REC00288,Grant Administration,West,In Progress,Low,10,12,False
+REC00289,Inspections,Central,Pending,Critical,34,4,True
+REC00290,Programme Support,South,Closed,Medium,6,3,True
+REC00291,Case Management,East,Open,Low,8,10,False
+REC00292,Inspections,Central,Pending,Medium,51,5,True
+REC00293,Grant Administration,Central,Pending,Low,11,3,True
+REC00294,Case Management,West,Open,Medium,57,3,True
+REC00295,Inspections,North,Pending,High,12,13,False
+REC00296,Programme Support,South,Closed,High,9,4,True
+REC00297,Inspections,North,In Progress,Critical,2,8,False
+REC00298,Programme Support,South,Closed,High,8,8,False
+REC00299,Grant Administration,South,Open,Medium,58,5,True
+REC00300,Programme Support,North,Open,Medium,11,6,True
+REC00301,Case Management,Central,Pending,High,53,4,True
+REC00302,Grant Administration,South,Closed,Critical,36,4,True
+REC00303,Case Management,North,Closed,High,10,9,True
+REC00304,Licensing,South,Open,Low,21,3,True
+REC00305,Citizen Feedback,East,Closed,Low,20,9,True
+REC00306,Programme Support,Central,Open,Low,48,3,True
+REC00307,Citizen Feedback,West,Closed,High,8,8,False
+REC00308,Citizen Feedback,South,Closed,High,36,5,True
+REC00309,Programme Support,East,Closed,High,29,10,True
+REC00310,Grant Administration,West,Open,Low,42,8,True
+REC00311,Licensing,West,Pending,Critical,12,13,False
+REC00312,Case Management,South,Closed,Medium,14,4,True
+REC00313,Inspections,North,Open,High,48,10,True
+REC00314,Case Management,South,Open,Critical,54,7,True
+REC00315,Inspections,East,Closed,Medium,50,10,True
+REC00316,Case Management,West,Closed,Medium,21,10,True
+REC00317,Programme Support,South,Pending,Medium,22,8,True
+REC00318,Licensing,North,Open,Critical,21,4,True
+REC00319,Inspections,South,Open,Critical,44,10,True
+REC00320,Grant Administration,Central,In Progress,Low,50,13,True
+REC00321,Case Management,North,Open,Critical,30,8,True
+REC00322,Case Management,East,Pending,Critical,39,8,True
+REC00323,Inspections,West,In Progress,Critical,20,10,True
+REC00324,Grant Administration,South,In Progress,Medium,24,3,True
+REC00325,Grant Administration,North,In Progress,High,23,4,True
+REC00326,Programme Support,Central,Closed,Low,7,11,False
+REC00327,Programme Support,North,Closed,High,9,13,False
+REC00328,Programme Support,Central,Open,High,1,10,False
+REC00329,Programme Support,East,In Progress,Critical,26,9,True
+REC00330,Programme Support,West,Pending,Low,38,9,True
+REC00331,Programme Support,East,Closed,High,38,7,True
+REC00332,Licensing,South,Pending,High,54,4,True
+REC00333,Grant Administration,North,Pending,Low,44,13,True
+REC00334,Programme Support,Central,Closed,Critical,22,8,True
+REC00335,Grant Administration,Central,Closed,High,44,12,True
+REC00336,Grant Administration,North,Closed,Medium,10,5,True
+REC00337,Citizen Feedback,North,Closed,High,55,6,True
+REC00338,Licensing,South,In Progress,Medium,58,12,True
+REC00339,Programme Support,East,In Progress,Critical,6,13,False
+REC00340,Case Management,Central,In Progress,High,17,4,True
+REC00341,Inspections,South,In Progress,Low,51,4,True
+REC00342,Case Management,East,Open,Low,50,10,True
+REC00343,Licensing,South,In Progress,High,38,10,True
+REC00344,Inspections,Central,Closed,Critical,24,12,True
+REC00345,Licensing,North,Pending,Critical,51,8,True
+REC00346,Grant Administration,North,In Progress,Low,10,7,True
+REC00347,Inspections,East,Open,High,56,10,True
+REC00348,Grant Administration,West,Closed,Critical,8,6,True
+REC00349,Case Management,East,Pending,Low,21,13,True
+REC00350,Case Management,West,Pending,Medium,56,6,True
+REC00351,Inspections,South,In Progress,High,6,7,False
+REC00352,Inspections,South,Pending,Medium,21,3,True
+REC00353,Programme Support,Central,In Progress,Medium,57,3,True
+REC00354,Licensing,West,In Progress,Critical,39,4,True
+REC00355,Programme Support,Central,Closed,Critical,24,10,True
+REC00356,Licensing,North,Closed,Critical,33,9,True
+REC00357,Programme Support,West,Open,High,59,12,True
+REC00358,Grant Administration,East,Closed,Medium,18,11,True
+REC00359,Inspections,North,Closed,High,56,7,True
+REC00360,Case Management,North,In Progress,Critical,28,4,True
+REC00361,Licensing,East,Closed,Medium,57,9,True
+REC00362,Licensing,North,In Progress,High,52,10,True
+REC00363,Case Management,West,In Progress,High,32,9,True
+REC00364,Programme Support,Central,Closed,Low,12,9,True
+REC00365,Licensing,North,Open,High,48,7,True
+REC00366,Grant Administration,West,Open,Critical,42,4,True
+REC00367,Inspections,South,Pending,High,27,8,True
+REC00368,Case Management,West,Pending,Medium,10,6,True
+REC00369,Inspections,Central,Closed,High,46,12,True
+REC00370,Licensing,West,Open,Low,57,4,True
+REC00371,Licensing,East,In Progress,Medium,52,11,True
+REC00372,Case Management,Central,Pending,Medium,42,9,True
+REC00373,Grant Administration,South,In Progress,Low,32,8,True
+REC00374,Citizen Feedback,East,Pending,Critical,42,7,True
+REC00375,Case Management,West,Closed,Medium,26,5,True
+REC00376,Citizen Feedback,Central,Open,Critical,25,12,True
+REC00377,Programme Support,South,Pending,Medium,11,12,False
+REC00378,Citizen Feedback,East,Open,Medium,23,6,True
+REC00379,Grant Administration,South,In Progress,Critical,34,5,True
+REC00380,Programme Support,West,Closed,Medium,57,13,True
+REC00381,Citizen Feedback,South,Open,Critical,52,10,True
+REC00382,Programme Support,North,Closed,Low,40,5,True
+REC00383,Citizen Feedback,East,Open,Critical,23,9,True
+REC00384,Grant Administration,South,In Progress,Low,29,9,True
+REC00385,Citizen Feedback,West,In Progress,Medium,31,9,True
+REC00386,Citizen Feedback,West,Closed,Critical,7,9,False
+REC00387,Citizen Feedback,South,In Progress,Medium,40,4,True
+REC00388,Case Management,West,Pending,Critical,33,12,True
+REC00389,Case Management,Central,Open,Low,21,5,True
+REC00390,Case Management,Central,In Progress,Low,2,12,False
+REC00391,Grant Administration,Central,Pending,Critical,18,11,True
+REC00392,Programme Support,North,Closed,Low,47,5,True
+REC00393,Licensing,South,Pending,Medium,33,4,True
+REC00394,Citizen Feedback,North,Closed,Medium,37,11,True
+REC00395,Citizen Feedback,West,Closed,High,34,12,True
+REC00396,Grant Administration,North,Open,Low,20,11,True
+REC00397,Citizen Feedback,West,Open,Medium,35,6,True
+REC00398,Case Management,West,Pending,Critical,51,11,True
+REC00399,Licensing,East,Open,Low,50,5,True
+REC00400,Inspections,Central,Open,Medium,54,9,True
+REC00401,Citizen Feedback,West,Open,Low,18,9,True
+REC00402,Case Management,East,Pending,Critical,46,13,True
+REC00403,Inspections,Central,In Progress,Medium,24,10,True
+REC00404,Licensing,West,Open,High,8,12,False
+REC00405,Inspections,West,Open,High,30,6,True
+REC00406,Case Management,North,Pending,Low,44,5,True
+REC00407,Programme Support,North,In Progress,Critical,53,5,True
+REC00408,Programme Support,Central,Open,Medium,10,7,True
+REC00409,Inspections,West,Closed,Critical,23,13,True
+REC00410,Grant Administration,South,Pending,Medium,52,3,True
+REC00411,Inspections,North,Open,Low,49,12,True
+REC00412,Citizen Feedback,Central,Open,Medium,11,5,True
+REC00413,Citizen Feedback,West,Closed,Critical,2,8,False
+REC00414,Programme Support,West,Closed,Critical,58,5,True
+REC00415,Grant Administration,South,Pending,Low,26,7,True
+REC00416,Case Management,Central,Pending,Critical,36,11,True
+REC00417,Citizen Feedback,West,Closed,Medium,33,4,True
+REC00418,Programme Support,North,Pending,Low,47,13,True
+REC00419,Licensing,South,Closed,Medium,13,4,True
+REC00420,Programme Support,Central,Open,Critical,40,8,True
+REC00421,Citizen Feedback,South,Closed,Low,25,8,True
+REC00422,Citizen Feedback,North,Closed,Medium,4,13,False
+REC00423,Programme Support,Central,In Progress,Critical,42,13,True
+REC00424,Case Management,South,Closed,Critical,19,10,True
+REC00425,Inspections,East,Closed,High,18,13,True
+REC00426,Citizen Feedback,North,In Progress,Critical,37,4,True
+REC00427,Programme Support,North,Pending,Medium,30,11,True
+REC00428,Programme Support,North,In Progress,Low,19,4,True
+REC00429,Grant Administration,East,Open,High,58,3,True
+REC00430,Inspections,East,In Progress,Critical,23,12,True
+REC00431,Licensing,West,Open,Critical,59,4,True
+REC00432,Case Management,South,Pending,Critical,54,9,True
+REC00433,Licensing,West,In Progress,Medium,16,10,True
+REC00434,Inspections,South,In Progress,High,1,7,False
+REC00435,Inspections,East,Pending,Medium,12,8,True
+REC00436,Inspections,East,Open,High,24,3,True
+REC00437,Licensing,West,In Progress,Low,34,8,True
+REC00438,Inspections,Central,Open,Medium,53,10,True
+REC00439,Programme Support,West,In Progress,Medium,57,5,True
+REC00440,Licensing,South,Closed,Low,8,13,False
+REC00441,Inspections,West,In Progress,High,18,3,True
+REC00442,Programme Support,North,Pending,Critical,57,13,True
+REC00443,Grant Administration,South,Pending,Low,48,6,True
+REC00444,Inspections,South,Open,Critical,5,3,True
+REC00445,Licensing,Central,In Progress,Critical,26,10,True
+REC00446,Citizen Feedback,East,Open,Low,30,7,True
+REC00447,Inspections,South,Open,High,54,3,True
+REC00448,Citizen Feedback,East,Closed,Critical,13,10,True
+REC00449,Programme Support,West,Closed,Low,19,11,True
+REC00450,Grant Administration,North,Pending,Medium,29,12,True
+REC00451,Case Management,Central,Open,Medium,3,4,False
+REC00452,Grant Administration,East,Pending,Medium,26,11,True
+REC00453,Inspections,South,In Progress,Low,40,10,True
+REC00454,Citizen Feedback,East,Open,Medium,59,9,True
+REC00455,Citizen Feedback,South,Open,Critical,58,5,True
+REC00456,Licensing,East,In Progress,Medium,58,4,True
+REC00457,Citizen Feedback,South,In Progress,Medium,12,9,True
+REC00458,Licensing,West,Pending,Critical,2,7,False
+REC00459,Programme Support,South,Pending,Medium,11,8,True
+REC00460,Case Management,South,In Progress,Critical,44,6,True
+REC00461,Inspections,North,Pending,Medium,28,4,True
+REC00462,Licensing,South,In Progress,Critical,18,11,True
+REC00463,Case Management,North,Open,Medium,13,5,True
+REC00464,Citizen Feedback,Central,Open,Critical,37,9,True
+REC00465,Citizen Feedback,North,Closed,Low,22,10,True
+REC00466,Case Management,West,Open,Critical,12,4,True
+REC00467,Citizen Feedback,North,In Progress,Medium,2,8,False
+REC00468,Programme Support,Central,Pending,Medium,37,13,True
+REC00469,Programme Support,West,Closed,High,7,10,False
+REC00470,Case Management,East,Pending,Critical,26,9,True
+REC00471,Licensing,East,In Progress,Low,26,13,True
+REC00472,Licensing,North,Open,Critical,24,5,True
+REC00473,Case Management,North,Closed,Critical,12,3,True
+REC00474,Licensing,Central,In Progress,Low,16,8,True
+REC00475,Licensing,Central,Closed,Critical,23,10,True
+REC00476,Programme Support,South,Closed,Low,40,8,True
+REC00477,Licensing,Central,Open,Low,9,7,True
+REC00478,Grant Administration,South,In Progress,Critical,32,13,True
+REC00479,Inspections,West,Pending,Critical,15,10,True
+REC00480,Citizen Feedback,North,Closed,Medium,37,4,True
+REC00481,Grant Administration,West,Closed,Medium,13,3,True
+REC00482,Licensing,Central,Pending,High,5,3,True
+REC00483,Programme Support,West,In Progress,High,11,6,True
+REC00484,Case Management,West,Closed,Critical,10,8,True
+REC00485,Licensing,West,Closed,Low,52,11,True
+REC00486,Programme Support,Central,Closed,High,13,3,True
+REC00487,Inspections,West,In Progress,Critical,41,3,True
+REC00488,Licensing,South,In Progress,High,53,7,True
+REC00489,Case Management,Central,Pending,Low,46,12,True
+REC00490,Programme Support,West,In Progress,Critical,50,7,True
+REC00491,Programme Support,Central,In Progress,Low,15,7,True
+REC00492,Programme Support,East,Open,Critical,42,12,True
+REC00493,Inspections,South,Pending,High,56,8,True
+REC00494,Licensing,West,Closed,Medium,7,10,False
+REC00495,Inspections,East,In Progress,High,40,5,True
+REC00496,Citizen Feedback,East,Closed,High,28,11,True
+REC00497,Citizen Feedback,Central,Closed,Medium,32,3,True
+REC00498,Licensing,East,Open,Medium,35,6,True
+REC00499,Inspections,South,In Progress,Critical,15,11,True
+REC00500,Case Management,South,Pending,Critical,48,10,True
+REC00501,Programme Support,North,In Progress,Low,36,12,True
+REC00502,Programme Support,South,Closed,Low,21,11,True
+REC00503,Licensing,East,Pending,High,6,3,True
+REC00504,Citizen Feedback,South,In Progress,Medium,1,11,False
+REC00505,Citizen Feedback,Central,Closed,Low,4,5,False
+REC00506,Programme Support,North,Closed,High,11,13,False
+REC00507,Licensing,East,Open,Medium,44,12,True
+REC00508,Inspections,North,Open,Critical,26,11,True
+REC00509,Citizen Feedback,East,Open,High,37,3,True
+REC00510,Inspections,Central,Closed,Critical,23,3,True
+REC00511,Citizen Feedback,North,In Progress,Low,29,11,True
+REC00512,Citizen Feedback,West,Open,Low,21,13,True
+REC00513,Grant Administration,East,In Progress,Medium,48,8,True
+REC00514,Citizen Feedback,West,Open,High,45,6,True
+REC00515,Case Management,North,Pending,Critical,45,9,True
+REC00516,Licensing,West,Pending,Medium,49,7,True
+REC00517,Licensing,West,Open,Low,27,12,True
+REC00518,Inspections,North,Closed,Low,39,9,True
+REC00519,Citizen Feedback,Central,Open,High,40,10,True
+REC00520,Case Management,West,Open,Critical,13,10,True
+REC00521,Inspections,West,Closed,High,23,3,True
+REC00522,Grant Administration,Central,Pending,Critical,59,10,True
+REC00523,Inspections,West,In Progress,Critical,16,8,True
+REC00524,Inspections,West,Open,High,30,6,True
+REC00525,Citizen Feedback,West,Closed,Medium,4,10,False
+REC00526,Grant Administration,South,Open,High,40,5,True
+REC00527,Inspections,Central,Closed,High,16,6,True
+REC00528,Case Management,West,In Progress,Low,31,8,True
+REC00529,Case Management,Central,In Progress,Low,53,13,True
+REC00530,Licensing,East,Pending,High,42,9,True
+REC00531,Grant Administration,East,Closed,High,25,6,True
+REC00532,Grant Administration,West,Closed,Low,44,6,True
+REC00533,Licensing,Central,Pending,Critical,12,9,True
+REC00534,Inspections,Central,Pending,High,26,8,True
+REC00535,Grant Administration,Central,Closed,Medium,37,13,True
+REC00536,Case Management,South,Pending,Medium,48,10,True
+REC00537,Case Management,East,In Progress,Medium,33,3,True
+REC00538,Citizen Feedback,Central,Open,High,28,12,True
+REC00539,Grant Administration,Central,In Progress,Critical,9,13,False
+REC00540,Inspections,South,Pending,Critical,12,9,True
+REC00541,Licensing,South,Closed,Low,5,9,False
+REC00542,Licensing,Central,Closed,High,54,13,True
+REC00543,Inspections,North,In Progress,Critical,52,9,True
+REC00544,Programme Support,Central,Closed,High,54,9,True
+REC00545,Citizen Feedback,Central,Pending,Low,28,12,True
+REC00546,Licensing,South,In Progress,Low,56,12,True
+REC00547,Grant Administration,South,Closed,Low,35,10,True
+REC00548,Citizen Feedback,Central,Open,Medium,5,11,False
+REC00549,Grant Administration,Central,Open,High,34,11,True
+REC00550,Case Management,Central,Pending,Low,46,4,True
+REC00551,Citizen Feedback,South,Closed,High,34,9,True
+REC00552,Licensing,Central,Pending,Medium,13,9,True
+REC00553,Citizen Feedback,Central,In Progress,Medium,39,6,True
+REC00554,Citizen Feedback,West,Open,Low,42,11,True
+REC00555,Citizen Feedback,North,In Progress,Low,45,10,True
+REC00556,Programme Support,East,Closed,Critical,48,3,True
+REC00557,Citizen Feedback,North,Pending,High,58,4,True
+REC00558,Grant Administration,West,Pending,Low,14,4,True
+REC00559,Case Management,East,Pending,Critical,11,13,False
+REC00560,Inspections,Central,In Progress,High,42,10,True
+REC00561,Citizen Feedback,West,Open,Low,38,3,True
+REC00562,Licensing,Central,In Progress,Critical,4,6,False
+REC00563,Citizen Feedback,South,In Progress,Critical,53,12,True
+REC00564,Licensing,West,Closed,High,33,7,True
+REC00565,Grant Administration,South,Closed,Critical,7,11,False
+REC00566,Licensing,West,Closed,High,56,9,True
+REC00567,Inspections,West,Open,High,41,10,True
+REC00568,Case Management,South,Open,High,8,13,False
+REC00569,Licensing,East,Closed,Medium,37,11,True
+REC00570,Licensing,North,Closed,Critical,51,9,True
+REC00571,Case Management,Central,Open,High,10,7,True
+REC00572,Inspections,West,Pending,Low,43,7,True
+REC00573,Citizen Feedback,Central,Open,Medium,57,12,True
+REC00574,Licensing,South,Open,Medium,15,13,True
+REC00575,Case Management,Central,Open,Critical,38,8,True
+REC00576,Grant Administration,South,Closed,High,15,7,True
+REC00577,Case Management,Central,Pending,Critical,5,13,False
+REC00578,Grant Administration,North,Open,Medium,29,11,True
+REC00579,Inspections,North,Closed,High,19,5,True
+REC00580,Citizen Feedback,North,In Progress,Low,54,5,True
+REC00581,Case Management,North,In Progress,High,51,9,True
+REC00582,Programme Support,North,Open,Medium,10,9,True
+REC00583,Licensing,North,In Progress,Low,12,8,True
+REC00584,Inspections,South,Pending,High,54,5,True
+REC00585,Case Management,West,In Progress,Low,4,9,False
+REC00586,Licensing,Central,In Progress,Low,31,7,True
+REC00587,Case Management,North,Pending,Medium,18,9,True
+REC00588,Grant Administration,South,Open,Low,16,4,True
+REC00589,Case Management,South,Open,Critical,40,8,True
+REC00590,Programme Support,South,Pending,Medium,36,10,True
+REC00591,Case Management,West,Pending,Critical,25,3,True
+REC00592,Case Management,Central,Pending,Low,23,6,True
+REC00593,Programme Support,West,In Progress,Critical,12,13,False
+REC00594,Inspections,East,Pending,High,34,3,True
+REC00595,Case Management,South,Closed,Low,36,3,True
+REC00596,Programme Support,East,In Progress,High,37,12,True
+REC00597,Licensing,North,Open,Critical,3,13,False
+REC00598,Grant Administration,North,Open,High,9,10,False
+REC00599,Grant Administration,West,Open,Low,53,9,True
+REC00600,Case Management,Central,In Progress,High,18,12,True
+REC00601,Inspections,East,Closed,Critical,43,3,True
+REC00602,Inspections,Central,Pending,Critical,35,13,True
+REC00603,Licensing,West,Pending,Critical,57,4,True
+REC00604,Case Management,North,Open,Low,55,6,True
+REC00605,Grant Administration,Central,Open,Critical,34,3,True
+REC00606,Inspections,Central,In Progress,Low,41,5,True
+REC00607,Case Management,North,Closed,High,14,10,True
+REC00608,Inspections,East,Pending,Critical,4,10,False
+REC00609,Programme Support,North,In Progress,High,29,10,True
+REC00610,Inspections,Central,Pending,Medium,41,8,True
+REC00611,Grant Administration,East,Open,High,45,8,True
+REC00612,Citizen Feedback,East,Pending,Medium,50,7,True
+REC00613,Licensing,North,Closed,High,15,11,True
+REC00614,Licensing,Central,Closed,Low,28,6,True
+REC00615,Grant Administration,West,Open,High,42,12,True
+REC00616,Inspections,Central,Closed,Low,16,9,True
+REC00617,Case Management,South,Closed,Low,12,3,True
+REC00618,Inspections,West,In Progress,Critical,52,11,True
+REC00619,Grant Administration,East,Pending,Low,5,9,False
+REC00620,Licensing,West,Open,Medium,34,12,True
+REC00621,Inspections,East,Open,Critical,42,11,True
+REC00622,Licensing,East,Open,Critical,1,9,False
+REC00623,Case Management,West,Open,High,39,4,True
+REC00624,Licensing,East,Open,Low,32,8,True
+REC00625,Licensing,East,Closed,Low,26,12,True
+REC00626,Citizen Feedback,South,In Progress,Medium,17,13,True
+REC00627,Citizen Feedback,Central,Open,High,48,6,True
+REC00628,Programme Support,Central,In Progress,High,59,5,True
+REC00629,Citizen Feedback,South,In Progress,Critical,27,4,True
+REC00630,Licensing,West,Closed,Critical,24,8,True
+REC00631,Grant Administration,North,Open,Critical,35,10,True
+REC00632,Licensing,North,Closed,Medium,46,8,True
+REC00633,Grant Administration,North,Open,Medium,42,11,True
+REC00634,Grant Administration,South,Closed,Critical,54,7,True
+REC00635,Citizen Feedback,South,In Progress,High,39,4,True
+REC00636,Inspections,East,Open,Medium,26,10,True
+REC00637,Case Management,North,Pending,High,49,11,True
+REC00638,Citizen Feedback,West,In Progress,High,38,12,True
+REC00639,Citizen Feedback,West,Pending,Low,23,6,True
+REC00640,Inspections,North,In Progress,Critical,22,8,True
+REC00641,Case Management,North,Closed,Low,4,13,False
+REC00642,Licensing,North,Open,Critical,49,12,True
+REC00643,Programme Support,South,In Progress,Critical,59,10,True
+REC00644,Programme Support,South,Closed,High,9,11,False
+REC00645,Licensing,South,Open,Critical,4,7,False
+REC00646,Citizen Feedback,Central,Open,High,7,8,False
+REC00647,Case Management,West,In Progress,High,23,13,True
+REC00648,Citizen Feedback,West,Open,Critical,2,6,False
+REC00649,Grant Administration,East,In Progress,High,49,7,True
+REC00650,Citizen Feedback,South,Open,High,24,9,True
+REC00651,Citizen Feedback,Central,Pending,High,40,11,True
+REC00652,Licensing,Central,Closed,Medium,55,12,True
+REC00653,Licensing,West,Pending,High,31,13,True
+REC00654,Licensing,South,In Progress,Medium,47,8,True
+REC00655,Programme Support,East,Pending,Medium,31,8,True
+REC00656,Grant Administration,South,In Progress,High,47,10,True
+REC00657,Licensing,North,Open,High,40,13,True
+REC00658,Case Management,South,Open,Medium,48,6,True
+REC00659,Programme Support,North,In Progress,Medium,51,5,True
+REC00660,Inspections,North,Pending,High,43,9,True
+REC00661,Case Management,East,Open,High,34,7,True
+REC00662,Case Management,West,Closed,Critical,55,4,True
+REC00663,Licensing,South,Open,Medium,24,4,True
+REC00664,Inspections,North,Closed,Medium,49,13,True
+REC00665,Inspections,South,Pending,Critical,26,8,True
+REC00666,Programme Support,West,Closed,Medium,16,10,True
+REC00667,Inspections,West,Closed,Low,57,3,True
+REC00668,Grant Administration,Central,Closed,Medium,47,13,True
+REC00669,Licensing,West,Closed,Critical,13,8,True
+REC00670,Inspections,East,Open,Low,15,4,True
+REC00671,Programme Support,North,Closed,High,27,4,True
+REC00672,Grant Administration,Central,Open,Critical,4,9,False
+REC00673,Citizen Feedback,East,Closed,Critical,16,12,True
+REC00674,Citizen Feedback,South,In Progress,High,30,3,True
+REC00675,Grant Administration,North,Pending,Critical,44,8,True
+REC00676,Programme Support,West,Closed,Medium,30,9,True
+REC00677,Grant Administration,North,In Progress,High,36,10,True
+REC00678,Licensing,South,Closed,Critical,3,9,False
+REC00679,Licensing,Central,Closed,High,22,8,True
+REC00680,Citizen Feedback,Central,Closed,High,49,11,True
+REC00681,Inspections,Central,In Progress,High,22,5,True
+REC00682,Programme Support,West,Pending,Low,50,13,True
+REC00683,Citizen Feedback,East,In Progress,Critical,57,8,True
+REC00684,Inspections,East,Pending,Low,50,6,True
+REC00685,Inspections,North,Closed,Critical,55,4,True
+REC00686,Licensing,West,Open,Medium,49,3,True
+REC00687,Case Management,Central,Closed,Medium,12,3,True
+REC00688,Case Management,Central,Pending,Medium,55,13,True
+REC00689,Grant Administration,South,In Progress,Critical,21,12,True
+REC00690,Licensing,South,Closed,High,56,5,True
+REC00691,Inspections,Central,In Progress,High,4,6,False
+REC00692,Programme Support,Central,In Progress,Low,31,4,True
+REC00693,Case Management,West,In Progress,Low,44,13,True
+REC00694,Inspections,East,Closed,Medium,31,13,True
+REC00695,Case Management,South,In Progress,Low,58,13,True
+REC00696,Case Management,East,In Progress,Critical,23,3,True
+REC00697,Case Management,West,Closed,Critical,54,6,True
+REC00698,Programme Support,Central,In Progress,Low,53,9,True
+REC00699,Licensing,East,Closed,Low,20,12,True
+REC00700,Programme Support,Central,Pending,Low,15,13,True
+REC00701,Citizen Feedback,Central,Pending,Low,23,8,True
+REC00702,Inspections,North,Pending,Medium,28,8,True
+REC00703,Licensing,East,In Progress,Medium,16,13,True
+REC00704,Licensing,East,Open,Low,37,11,True
+REC00705,Licensing,Central,Open,Critical,21,4,True
+REC00706,Licensing,West,In Progress,Medium,15,6,True
+REC00707,Programme Support,North,Open,Critical,17,7,True
+REC00708,Licensing,Central,Closed,High,50,3,True
+REC00709,Grant Administration,South,Open,Critical,37,10,True
+REC00710,Inspections,South,In Progress,Low,13,10,True
+REC00711,Licensing,North,In Progress,High,19,8,True
+REC00712,Inspections,West,Closed,Medium,30,7,True
+REC00713,Grant Administration,Central,Pending,Medium,45,10,True
+REC00714,Grant Administration,East,In Progress,High,18,5,True
+REC00715,Inspections,North,Closed,Critical,14,5,True
+REC00716,Case Management,West,Open,Medium,36,4,True
+REC00717,Citizen Feedback,East,Open,Low,36,7,True
+REC00718,Case Management,South,Closed,High,20,5,True
+REC00719,Case Management,South,Closed,Low,52,5,True
+REC00720,Programme Support,East,In Progress,High,19,8,True
+REC00721,Case Management,North,Open,Medium,45,10,True
+REC00722,Licensing,South,Closed,Critical,44,4,True
+REC00723,Programme Support,Central,Open,High,7,6,True
+REC00724,Programme Support,East,Closed,High,57,13,True
+REC00725,Grant Administration,East,Open,Low,44,9,True
+REC00726,Case Management,South,Pending,Medium,53,3,True
+REC00727,Grant Administration,North,In Progress,Low,4,3,True
+REC00728,Inspections,Central,Open,Medium,59,12,True
+REC00729,Citizen Feedback,North,Pending,Low,34,9,True
+REC00730,Programme Support,West,Open,High,2,9,False
+REC00731,Inspections,West,Open,Low,5,3,True
+REC00732,Inspections,South,Pending,Critical,55,3,True
+REC00733,Licensing,South,Open,Medium,10,6,True
+REC00734,Citizen Feedback,South,Open,Medium,32,7,True
+REC00735,Inspections,West,In Progress,High,42,7,True
+REC00736,Inspections,North,Pending,Medium,41,6,True
+REC00737,Citizen Feedback,North,Pending,Critical,13,10,True
+REC00738,Citizen Feedback,South,Closed,Low,39,9,True
+REC00739,Inspections,Central,Open,High,5,11,False
+REC00740,Citizen Feedback,North,In Progress,Critical,58,9,True
+REC00741,Inspections,West,Open,Medium,10,12,False
+REC00742,Inspections,East,Open,Medium,10,3,True
+REC00743,Licensing,East,Closed,Critical,38,9,True
+REC00744,Case Management,East,Open,Low,27,3,True
+REC00745,Inspections,Central,In Progress,Low,51,9,True
+REC00746,Grant Administration,South,In Progress,High,21,12,True
+REC00747,Programme Support,West,Closed,Medium,8,10,False
+REC00748,Case Management,Central,Open,Critical,1,13,False
+REC00749,Case Management,West,In Progress,Low,28,11,True
+REC00750,Case Management,West,Open,High,49,5,True
+REC00751,Licensing,South,Open,Medium,39,6,True
+REC00752,Inspections,East,Open,Medium,14,6,True
+REC00753,Licensing,South,Closed,High,21,11,True
+REC00754,Inspections,Central,Open,High,30,9,True
+REC00755,Licensing,Central,In Progress,Low,21,5,True
+REC00756,Licensing,Central,Open,Critical,49,12,True
+REC00757,Programme Support,South,In Progress,Medium,9,7,True
+REC00758,Grant Administration,West,Open,Critical,17,9,True
+REC00759,Licensing,West,In Progress,Medium,5,10,False
+REC00760,Programme Support,North,In Progress,Medium,58,3,True
+REC00761,Citizen Feedback,Central,Open,Critical,57,4,True
+REC00762,Grant Administration,West,Open,High,31,9,True
+REC00763,Licensing,North,In Progress,Low,52,13,True
+REC00764,Case Management,West,Pending,Medium,40,4,True
+REC00765,Citizen Feedback,Central,Closed,High,38,9,True
+REC00766,Citizen Feedback,East,Pending,Medium,43,11,True
+REC00767,Programme Support,Central,Pending,Low,19,13,True
+REC00768,Citizen Feedback,South,Open,Medium,36,4,True
+REC00769,Grant Administration,West,Closed,Low,50,9,True
+REC00770,Licensing,West,Pending,Low,33,6,True
+REC00771,Licensing,South,Open,Medium,13,13,False
+REC00772,Case Management,South,Pending,Medium,14,4,True
+REC00773,Programme Support,East,Pending,Low,56,9,True
+REC00774,Case Management,West,Open,High,33,7,True
+REC00775,Citizen Feedback,West,Open,Critical,29,3,True
+REC00776,Case Management,East,Open,Low,43,7,True
+REC00777,Grant Administration,North,Closed,Medium,49,5,True
+REC00778,Licensing,East,Pending,Medium,36,9,True
+REC00779,Citizen Feedback,Central,Open,High,58,8,True
+REC00780,Case Management,West,In Progress,Critical,44,10,True
+REC00781,Programme Support,South,Pending,Low,10,7,True
+REC00782,Grant Administration,Central,In Progress,Low,31,4,True
+REC00783,Grant Administration,West,Closed,Critical,6,11,False
+REC00784,Case Management,East,Open,Low,57,13,True
+REC00785,Licensing,Central,In Progress,Critical,1,10,False
+REC00786,Case Management,West,Closed,Medium,7,8,False
+REC00787,Citizen Feedback,North,Open,Critical,58,12,True
+REC00788,Case Management,North,In Progress,Low,27,9,True
+REC00789,Grant Administration,South,In Progress,Critical,21,11,True
+REC00790,Case Management,West,Closed,High,28,9,True
+REC00791,Licensing,North,Open,Medium,16,5,True
+REC00792,Programme Support,East,Open,Medium,56,8,True
+REC00793,Inspections,West,In Progress,Critical,46,13,True
+REC00794,Case Management,East,In Progress,Low,23,13,True
+REC00795,Licensing,East,In Progress,High,52,9,True
+REC00796,Licensing,North,Open,Medium,20,4,True
+REC00797,Programme Support,West,Closed,Medium,38,5,True
+REC00798,Grant Administration,Central,Closed,Low,54,6,True
+REC00799,Licensing,North,Open,Low,25,12,True
+REC00800,Licensing,North,Pending,High,28,8,True
+REC00801,Licensing,West,Closed,Critical,5,3,True
+REC00802,Licensing,West,In Progress,Low,56,11,True
+REC00803,Citizen Feedback,East,Pending,Critical,21,7,True
+REC00804,Citizen Feedback,West,Pending,High,18,9,True
+REC00805,Grant Administration,East,Closed,Critical,47,11,True
+REC00806,Case Management,North,Pending,Medium,6,11,False
+REC00807,Licensing,South,Pending,Critical,57,3,True
+REC00808,Programme Support,Central,Closed,High,29,3,True
+REC00809,Case Management,North,Closed,High,19,5,True
+REC00810,Programme Support,West,Pending,High,33,8,True
+REC00811,Case Management,Central,In Progress,Critical,1,4,False
+REC00812,Grant Administration,South,Open,Medium,45,12,True
+REC00813,Licensing,South,Pending,Low,3,13,False
+REC00814,Licensing,East,Pending,Medium,42,3,True
+REC00815,Inspections,Central,In Progress,Critical,21,3,True
+REC00816,Programme Support,East,Pending,Critical,35,7,True
+REC00817,Case Management,North,Pending,Low,41,6,True
+REC00818,Case Management,Central,Open,Critical,40,3,True
+REC00819,Citizen Feedback,North,Open,High,3,6,False
+REC00820,Inspections,East,Open,High,25,5,True
+REC00821,Citizen Feedback,Central,Closed,High,45,4,True
+REC00822,Citizen Feedback,East,Closed,High,38,11,True
+REC00823,Citizen Feedback,Central,Open,High,45,13,True
+REC00824,Programme Support,East,Open,Critical,55,3,True
+REC00825,Programme Support,South,Closed,Low,20,9,True
+REC00826,Grant Administration,East,In Progress,Low,52,6,True
+REC00827,Grant Administration,South,Pending,High,44,7,True
+REC00828,Citizen Feedback,East,Pending,Critical,45,12,True
+REC00829,Inspections,Central,Open,Medium,34,7,True
+REC00830,Case Management,Central,In Progress,Medium,21,3,True
+REC00831,Programme Support,Central,Closed,Critical,56,8,True
+REC00832,Inspections,West,Open,High,55,11,True
+REC00833,Licensing,North,In Progress,Low,48,4,True
+REC00834,Programme Support,Central,In Progress,Critical,23,9,True
+REC00835,Programme Support,South,In Progress,Medium,6,8,False
+REC00836,Grant Administration,Central,Closed,Medium,51,7,True
+REC00837,Case Management,West,Closed,Medium,53,6,True
+REC00838,Case Management,South,Pending,High,13,6,True
+REC00839,Licensing,West,Pending,Medium,49,8,True
+REC00840,Licensing,South,In Progress,Critical,23,6,True
+REC00841,Programme Support,East,In Progress,Critical,9,7,True
+REC00842,Citizen Feedback,North,Closed,Medium,17,8,True
+REC00843,Grant Administration,North,Pending,Critical,2,7,False
+REC00844,Grant Administration,West,In Progress,Medium,19,9,True
+REC00845,Programme Support,North,Pending,Medium,19,11,True
+REC00846,Inspections,West,Pending,Low,56,12,True
+REC00847,Citizen Feedback,West,In Progress,High,7,9,False
+REC00848,Programme Support,West,Closed,High,54,9,True
+REC00849,Citizen Feedback,North,In Progress,Low,42,6,True
+REC00850,Citizen Feedback,West,In Progress,Low,42,3,True
+REC00851,Citizen Feedback,North,Pending,High,59,10,True
+REC00852,Programme Support,West,In Progress,Medium,20,6,True
+REC00853,Grant Administration,Central,Closed,Medium,9,3,True
+REC00854,Grant Administration,West,In Progress,High,17,7,True
+REC00855,Citizen Feedback,South,Closed,Medium,27,10,True
+REC00856,Inspections,West,Closed,Low,47,6,True
+REC00857,Case Management,East,Pending,Medium,2,10,False
+REC00858,Programme Support,West,Open,Medium,36,10,True
+REC00859,Case Management,South,Open,Critical,19,5,True
+REC00860,Inspections,South,Pending,Critical,17,11,True
+REC00861,Programme Support,North,In Progress,Critical,5,5,False
+REC00862,Citizen Feedback,Central,Pending,Medium,39,3,True
+REC00863,Grant Administration,West,Closed,High,18,4,True
+REC00864,Case Management,North,Open,Low,53,8,True
+REC00865,Licensing,Central,Pending,Medium,54,12,True
+REC00866,Licensing,West,In Progress,High,59,4,True
+REC00867,Inspections,East,Pending,Medium,7,8,False
+REC00868,Citizen Feedback,West,Open,Low,17,3,True
+REC00869,Case Management,South,Pending,Medium,39,13,True
+REC00870,Citizen Feedback,South,Pending,Low,36,3,True
+REC00871,Case Management,East,Open,Medium,40,7,True
+REC00872,Inspections,North,Closed,Low,45,12,True
+REC00873,Inspections,Central,Closed,Medium,4,13,False
+REC00874,Licensing,West,Open,Low,38,11,True
+REC00875,Citizen Feedback,South,Pending,Critical,25,10,True
+REC00876,Programme Support,North,Open,Medium,5,5,False
+REC00877,Licensing,East,Closed,Medium,30,5,True
+REC00878,Citizen Feedback,South,In Progress,High,12,3,True
+REC00879,Licensing,East,Pending,High,4,5,False
+REC00880,Programme Support,West,Closed,Low,24,13,True
+REC00881,Grant Administration,Central,Pending,Medium,29,3,True
+REC00882,Grant Administration,South,Open,Low,9,10,False
+REC00883,Grant Administration,South,In Progress,Critical,4,3,True
+REC00884,Grant Administration,West,Open,High,51,7,True
+REC00885,Case Management,North,In Progress,Low,24,11,True
+REC00886,Grant Administration,Central,Pending,Low,14,9,True
+REC00887,Programme Support,South,Pending,High,5,6,False
+REC00888,Inspections,Central,Open,Medium,18,13,True
+REC00889,Inspections,South,In Progress,Low,42,11,True
+REC00890,Case Management,Central,In Progress,High,57,11,True
+REC00891,Grant Administration,East,Pending,Medium,19,4,True
+REC00892,Grant Administration,South,Open,Critical,12,12,False
+REC00893,Grant Administration,Central,In Progress,High,18,12,True
+REC00894,Licensing,North,Pending,Low,17,13,True
+REC00895,Citizen Feedback,East,Closed,Critical,30,8,True
+REC00896,Licensing,East,Open,Medium,24,6,True
+REC00897,Citizen Feedback,North,Closed,Medium,11,10,True
+REC00898,Grant Administration,Central,Open,High,35,13,True
+REC00899,Grant Administration,West,Pending,High,23,9,True
+REC00900,Licensing,North,In Progress,High,17,9,True
+REC00901,Licensing,Central,In Progress,Medium,1,13,False
+REC00902,Citizen Feedback,North,In Progress,Critical,15,12,True
+REC00903,Inspections,North,Open,Medium,32,11,True
+REC00904,Citizen Feedback,South,Pending,Low,9,7,True
+REC00905,Licensing,Central,Closed,Medium,15,8,True
+REC00906,Programme Support,West,Pending,Low,28,3,True
+REC00907,Licensing,South,Closed,Critical,24,8,True
+REC00908,Programme Support,North,Open,High,35,4,True
+REC00909,Case Management,North,Open,High,22,8,True
+REC00910,Licensing,North,Closed,Medium,27,11,True
+REC00911,Case Management,Central,Closed,High,19,10,True
+REC00912,Inspections,Central,Closed,Critical,45,11,True
+REC00913,Citizen Feedback,South,Pending,High,12,12,False
+REC00914,Programme Support,West,Closed,Medium,20,10,True
+REC00915,Citizen Feedback,South,Open,Critical,1,5,False
+REC00916,Case Management,East,Open,Low,21,10,True
+REC00917,Programme Support,North,In Progress,Medium,49,8,True
+REC00918,Citizen Feedback,North,Closed,Low,45,8,True
+REC00919,Licensing,North,Pending,Critical,1,8,False
+REC00920,Grant Administration,South,Pending,Medium,10,5,True
+REC00921,Case Management,South,Pending,Medium,47,12,True
+REC00922,Citizen Feedback,North,In Progress,Critical,59,3,True
+REC00923,Case Management,South,Open,High,59,6,True
+REC00924,Case Management,Central,Pending,Medium,32,12,True
+REC00925,Programme Support,Central,Open,Medium,39,8,True
+REC00926,Programme Support,South,In Progress,Low,22,13,True
+REC00927,Grant Administration,North,Closed,High,18,12,True
+REC00928,Licensing,South,Closed,Low,48,4,True
+REC00929,Case Management,South,Closed,Low,46,9,True
+REC00930,Citizen Feedback,South,Pending,High,32,9,True
+REC00931,Inspections,East,Closed,High,27,13,True
+REC00932,Case Management,Central,Pending,Critical,28,6,True
+REC00933,Case Management,West,In Progress,High,18,6,True
+REC00934,Grant Administration,West,In Progress,Medium,59,3,True
+REC00935,Licensing,East,Pending,High,39,4,True
+REC00936,Inspections,South,Open,Critical,49,11,True
+REC00937,Programme Support,East,Closed,Critical,29,12,True
+REC00938,Programme Support,East,Closed,Critical,18,10,True
+REC00939,Citizen Feedback,North,Closed,High,44,10,True
+REC00940,Inspections,Central,Pending,High,8,11,False
+REC00941,Programme Support,West,In Progress,Low,54,9,True
+REC00942,Citizen Feedback,South,Closed,Low,31,11,True
+REC00943,Licensing,West,In Progress,Medium,34,12,True
+REC00944,Citizen Feedback,West,Closed,Low,7,4,True
+REC00945,Programme Support,Central,Closed,Medium,36,8,True
+REC00946,Grant Administration,West,Pending,Critical,18,5,True
+REC00947,Grant Administration,West,Open,Low,38,13,True
+REC00948,Grant Administration,East,Pending,High,59,8,True
+REC00949,Programme Support,Central,Closed,Low,9,5,True
+REC00950,Grant Administration,North,Closed,Medium,59,10,True
+REC00951,Inspections,South,Open,Low,9,13,False
+REC00952,Licensing,West,In Progress,Critical,46,6,True
+REC00953,Citizen Feedback,South,In Progress,High,8,12,False
+REC00954,Citizen Feedback,North,Closed,Medium,51,8,True
+REC00955,Programme Support,South,In Progress,High,35,11,True
+REC00956,Grant Administration,North,Closed,High,18,4,True
+REC00957,Grant Administration,East,Open,Medium,5,4,True
+REC00958,Case Management,West,Open,High,14,9,True
+REC00959,Licensing,North,Closed,High,28,4,True
+REC00960,Inspections,South,Open,Low,30,4,True
+REC00961,Citizen Feedback,West,Pending,High,4,6,False
+REC00962,Case Management,East,Pending,High,39,11,True
+REC00963,Case Management,West,Open,High,20,10,True
+REC00964,Programme Support,North,Closed,High,25,4,True
+REC00965,Citizen Feedback,East,Closed,Medium,28,10,True
+REC00966,Programme Support,South,Open,Critical,12,6,True
+REC00967,Inspections,East,In Progress,Low,2,4,False
+REC00968,Case Management,East,Pending,High,43,13,True
+REC00969,Case Management,Central,In Progress,High,14,12,True
+REC00970,Licensing,East,Closed,Medium,22,9,True
+REC00971,Inspections,East,Closed,Critical,31,8,True
+REC00972,Case Management,West,In Progress,High,23,12,True
+REC00973,Inspections,South,Open,Medium,48,7,True
+REC00974,Citizen Feedback,West,In Progress,Low,20,13,True
+REC00975,Grant Administration,West,In Progress,Low,38,3,True
+REC00976,Case Management,North,Pending,High,55,4,True
+REC00977,Licensing,West,Pending,High,4,10,False
+REC00978,Citizen Feedback,Central,In Progress,Critical,15,3,True
+REC00979,Inspections,Central,In Progress,Critical,24,5,True
+REC00980,Programme Support,North,Closed,High,25,4,True
+REC00981,Citizen Feedback,South,Pending,Medium,1,7,False
+REC00982,Case Management,South,Pending,Critical,7,6,True
+REC00983,Inspections,West,Closed,High,57,9,True
+REC00984,Grant Administration,West,Open,Critical,31,7,True
+REC00985,Citizen Feedback,West,Pending,High,12,10,True
+REC00986,Case Management,South,Pending,Low,42,6,True
+REC00987,Licensing,East,Open,High,5,8,False
+REC00988,Programme Support,Central,Pending,Low,44,6,True
+REC00989,Inspections,East,Pending,Critical,50,4,True
+REC00990,Citizen Feedback,East,Open,High,42,3,True
+REC00991,Citizen Feedback,South,Open,Critical,38,3,True
+REC00992,Grant Administration,East,In Progress,Low,12,10,True
+REC00993,Grant Administration,North,Closed,High,39,6,True
+REC00994,Licensing,West,Closed,Critical,18,7,True
+REC00995,Programme Support,North,Open,Low,2,13,False
+REC00996,Licensing,Central,Open,Critical,10,10,False
+REC00997,Case Management,West,Pending,Medium,15,9,True
+REC00998,Case Management,East,In Progress,Low,30,10,True
+REC00999,Licensing,Central,In Progress,Low,44,10,True
+REC01000,Programme Support,West,Open,Low,58,8,True
+REC01001,Licensing,East,Pending,High,17,12,True
+REC01002,Programme Support,North,Pending,High,4,4,False
+REC01003,Programme Support,West,Closed,High,7,8,False
+REC01004,Inspections,East,Closed,Medium,41,3,True
+REC01005,Programme Support,North,Pending,Medium,31,3,True
+REC01006,Grant Administration,Central,Closed,Low,51,13,True
+REC01007,Programme Support,Central,Open,Medium,59,5,True
+REC01008,Programme Support,Central,Pending,Critical,55,5,True
+REC01009,Programme Support,Central,Closed,Low,39,13,True
+REC01010,Case Management,South,In Progress,Low,55,7,True
+REC01011,Grant Administration,West,Pending,Critical,34,3,True
+REC01012,Grant Administration,West,Pending,Low,6,12,False
+REC01013,Licensing,South,In Progress,Medium,50,8,True
+REC01014,Inspections,East,Open,High,38,9,True
+REC01015,Programme Support,East,In Progress,Critical,45,12,True
+REC01016,Citizen Feedback,Central,Pending,Medium,58,13,True
+REC01017,Inspections,North,Open,Critical,51,5,True
+REC01018,Inspections,East,Closed,Critical,34,6,True
+REC01019,Grant Administration,North,Closed,Low,44,12,True
+REC01020,Inspections,West,Closed,Low,15,13,True
+REC01021,Programme Support,North,Pending,Medium,14,12,True
+REC01022,Programme Support,West,In Progress,Critical,6,12,False
+REC01023,Case Management,South,Open,Low,50,12,True
+REC01024,Programme Support,South,Closed,Low,37,12,True
+REC01025,Programme Support,Central,Open,Critical,50,5,True
+REC01026,Grant Administration,East,Pending,Medium,32,3,True
+REC01027,Programme Support,Central,Closed,Medium,3,10,False
+REC01028,Case Management,West,Pending,Critical,3,12,False
+REC01029,Citizen Feedback,Central,In Progress,Medium,22,12,True
+REC01030,Grant Administration,North,Pending,Low,22,4,True
+REC01031,Citizen Feedback,West,Pending,Critical,10,3,True
+REC01032,Grant Administration,South,In Progress,Low,51,10,True
+REC01033,Licensing,East,Open,High,3,9,False
+REC01034,Inspections,West,In Progress,High,12,9,True
+REC01035,Licensing,West,In Progress,Medium,29,6,True
+REC01036,Programme Support,North,Pending,High,48,13,True
+REC01037,Citizen Feedback,East,Open,Low,17,11,True
+REC01038,Programme Support,South,Closed,High,7,8,False
+REC01039,Inspections,West,In Progress,Low,13,4,True
+REC01040,Grant Administration,West,Open,Medium,56,3,True
+REC01041,Inspections,North,In Progress,Medium,2,3,False
+REC01042,Case Management,Central,In Progress,Low,4,11,False
+REC01043,Inspections,South,In Progress,High,10,6,True
+REC01044,Case Management,East,In Progress,Medium,39,7,True
+REC01045,Inspections,West,Pending,Critical,24,5,True
+REC01046,Case Management,West,Open,Medium,17,6,True
+REC01047,Citizen Feedback,South,Open,High,52,10,True
+REC01048,Programme Support,Central,Open,Critical,6,6,False
+REC01049,Programme Support,West,In Progress,High,19,11,True
+REC01050,Licensing,South,Pending,Low,5,11,False
+REC01051,Programme Support,North,In Progress,Critical,32,8,True
+REC01052,Grant Administration,Central,In Progress,High,10,4,True
+REC01053,Inspections,East,Open,Critical,9,12,False
+REC01054,Licensing,West,In Progress,High,27,13,True
+REC01055,Grant Administration,South,Closed,Critical,13,9,True
+REC01056,Grant Administration,North,In Progress,High,19,11,True
+REC01057,Case Management,East,Closed,Low,21,8,True
+REC01058,Programme Support,South,In Progress,Critical,24,5,True
+REC01059,Citizen Feedback,South,Pending,Critical,38,9,True
+REC01060,Citizen Feedback,East,Pending,Critical,4,7,False
+REC01061,Licensing,North,Open,Critical,24,3,True
+REC01062,Citizen Feedback,North,In Progress,Low,59,5,True
+REC01063,Inspections,Central,Closed,Critical,35,7,True
+REC01064,Citizen Feedback,West,Closed,Medium,3,9,False
+REC01065,Licensing,East,In Progress,Low,4,5,False
+REC01066,Citizen Feedback,East,Closed,Medium,57,8,True
+REC01067,Inspections,East,Pending,Critical,37,7,True
+REC01068,Case Management,North,Closed,High,40,3,True
+REC01069,Licensing,West,Open,Medium,48,12,True
+REC01070,Case Management,Central,Pending,Critical,54,8,True
+REC01071,Case Management,South,Pending,Medium,35,10,True
+REC01072,Case Management,South,Pending,Critical,31,3,True
+REC01073,Grant Administration,East,In Progress,Critical,56,4,True
+REC01074,Programme Support,West,In Progress,Critical,44,6,True
+REC01075,Grant Administration,North,Pending,High,25,4,True
+REC01076,Programme Support,West,In Progress,Medium,40,13,True
+REC01077,Case Management,West,Closed,Low,13,11,True
+REC01078,Licensing,North,In Progress,Low,4,12,False
+REC01079,Programme Support,East,In Progress,Low,46,10,True
+REC01080,Inspections,West,Pending,Low,14,10,True
+REC01081,Inspections,South,Open,Critical,13,6,True
+REC01082,Citizen Feedback,North,Open,Medium,27,7,True
+REC01083,Programme Support,Central,Open,Medium,6,6,False
+REC01084,Licensing,East,Closed,High,17,11,True
+REC01085,Grant Administration,North,In Progress,Medium,36,4,True
+REC01086,Case Management,Central,Open,Medium,40,13,True
+REC01087,Citizen Feedback,Central,Pending,Medium,49,10,True
+REC01088,Inspections,West,Open,High,35,4,True
+REC01089,Grant Administration,West,Open,Low,17,3,True
+REC01090,Grant Administration,West,In Progress,Medium,41,12,True
+REC01091,Case Management,North,In Progress,High,2,5,False
+REC01092,Programme Support,North,In Progress,High,57,11,True
+REC01093,Inspections,East,Closed,Critical,13,5,True
+REC01094,Licensing,West,Closed,High,52,11,True
+REC01095,Grant Administration,Central,Open,Low,2,9,False
+REC01096,Case Management,South,In Progress,Medium,52,12,True
+REC01097,Licensing,East,Open,High,28,3,True
+REC01098,Programme Support,North,Pending,Low,43,12,True
+REC01099,Inspections,East,Pending,High,59,7,True
+REC01100,Programme Support,East,In Progress,High,26,11,True
+REC01101,Grant Administration,East,In Progress,High,22,5,True
+REC01102,Licensing,East,Pending,High,47,11,True
+REC01103,Licensing,South,In Progress,High,43,7,True
+REC01104,Licensing,West,Closed,Low,55,11,True
+REC01105,Grant Administration,Central,Closed,Medium,3,12,False
+REC01106,Grant Administration,East,In Progress,Medium,35,8,True
+REC01107,Programme Support,East,Pending,Medium,58,11,True
+REC01108,Citizen Feedback,East,Open,Medium,12,9,True
+REC01109,Programme Support,West,In Progress,Low,24,9,True
+REC01110,Inspections,North,In Progress,Critical,5,10,False
+REC01111,Case Management,North,Open,Critical,20,9,True
+REC01112,Licensing,South,In Progress,Low,39,11,True
+REC01113,Citizen Feedback,North,Open,Low,39,13,True
+REC01114,Case Management,East,Pending,High,13,11,True
+REC01115,Citizen Feedback,East,Closed,High,41,8,True
+REC01116,Programme Support,East,Pending,High,57,9,True
+REC01117,Grant Administration,South,Closed,Medium,53,4,True
+REC01118,Licensing,East,Open,High,45,11,True
+REC01119,Programme Support,North,Closed,Critical,12,3,True
+REC01120,Case Management,West,Pending,Medium,13,3,True
+REC01121,Case Management,West,Closed,High,56,5,True
+REC01122,Case Management,Central,Open,Medium,10,8,True
+REC01123,Case Management,North,Closed,Critical,33,7,True
+REC01124,Case Management,East,In Progress,High,57,4,True
+REC01125,Citizen Feedback,West,Pending,Critical,40,11,True
+REC01126,Programme Support,North,In Progress,Critical,54,12,True
+REC01127,Licensing,West,Open,Critical,16,6,True
+REC01128,Grant Administration,East,Closed,High,45,6,True
+REC01129,Grant Administration,West,In Progress,Low,35,7,True
+REC01130,Programme Support,Central,In Progress,High,3,10,False
+REC01131,Programme Support,Central,Closed,Critical,56,12,True
+REC01132,Grant Administration,West,Closed,High,5,6,False
+REC01133,Grant Administration,North,Pending,Critical,26,7,True
+REC01134,Citizen Feedback,North,In Progress,Low,11,6,True
+REC01135,Inspections,North,In Progress,Medium,7,8,False
+REC01136,Licensing,West,Open,Low,53,5,True
+REC01137,Case Management,North,Pending,Low,56,10,True
+REC01138,Inspections,East,Open,Medium,10,8,True
+REC01139,Programme Support,Central,In Progress,High,42,12,True
+REC01140,Grant Administration,East,Open,Medium,52,7,True
+REC01141,Inspections,North,In Progress,High,34,4,True
+REC01142,Licensing,East,In Progress,High,3,12,False
+REC01143,Programme Support,North,Open,Critical,8,12,False
+REC01144,Case Management,West,Open,Critical,31,9,True
+REC01145,Case Management,East,Closed,Medium,11,4,True
+REC01146,Licensing,West,Closed,Low,45,3,True
+REC01147,Licensing,West,Closed,Medium,7,9,False
+REC01148,Grant Administration,South,In Progress,High,45,7,True
+REC01149,Case Management,North,Open,Critical,2,3,False
+REC01150,Programme Support,Central,Pending,Medium,6,6,False
+REC01151,Inspections,North,In Progress,Medium,41,6,True
+REC01152,Programme Support,Central,Pending,Critical,32,12,True
+REC01153,Citizen Feedback,North,Open,Critical,20,9,True
+REC01154,Citizen Feedback,West,In Progress,Critical,57,11,True
+REC01155,Licensing,East,Pending,High,34,4,True
+REC01156,Grant Administration,East,Pending,Critical,50,3,True
+REC01157,Citizen Feedback,South,Closed,Low,16,4,True
+REC01158,Case Management,Central,Closed,Medium,25,9,True
+REC01159,Programme Support,Central,Closed,Critical,12,12,False
+REC01160,Programme Support,Central,In Progress,Critical,7,8,False
+REC01161,Licensing,West,Open,High,39,6,True
+REC01162,Inspections,Central,Open,High,17,3,True
+REC01163,Licensing,East,Closed,Medium,45,3,True
+REC01164,Inspections,West,Closed,Low,11,7,True
+REC01165,Licensing,North,Closed,Medium,6,3,True
+REC01166,Licensing,Central,Pending,Critical,23,9,True
+REC01167,Licensing,Central,Closed,Low,27,13,True
+REC01168,Inspections,North,Pending,Low,46,3,True
+REC01169,Inspections,Central,Open,Low,6,3,True
+REC01170,Licensing,North,In Progress,Low,38,4,True
+REC01171,Citizen Feedback,West,In Progress,Medium,2,13,False
+REC01172,Grant Administration,East,In Progress,High,22,12,True
+REC01173,Grant Administration,North,In Progress,High,20,5,True
+REC01174,Grant Administration,South,Pending,Critical,25,13,True
+REC01175,Inspections,North,Pending,High,15,3,True
+REC01176,Inspections,Central,Closed,High,49,11,True
+REC01177,Citizen Feedback,West,Pending,High,29,12,True
+REC01178,Grant Administration,West,Closed,High,8,10,False
+REC01179,Grant Administration,North,Closed,Critical,37,7,True
+REC01180,Licensing,East,In Progress,Medium,49,13,True
+REC01181,Inspections,South,Pending,Low,52,4,True
+REC01182,Grant Administration,West,Pending,High,33,7,True
+REC01183,Programme Support,Central,Closed,Medium,22,8,True
+REC01184,Citizen Feedback,Central,Closed,High,50,3,True
+REC01185,Programme Support,East,Open,High,47,13,True
+REC01186,Programme Support,West,Open,Low,5,6,False
+REC01187,Citizen Feedback,North,Closed,Low,39,11,True
+REC01188,Programme Support,Central,Open,Low,18,4,True
+REC01189,Grant Administration,East,Open,High,38,7,True
+REC01190,Inspections,West,Closed,High,54,3,True
+REC01191,Citizen Feedback,West,Closed,High,53,6,True
+REC01192,Licensing,West,Pending,Low,37,6,True
+REC01193,Programme Support,West,Closed,Critical,30,8,True
+REC01194,Citizen Feedback,West,Closed,Medium,51,12,True
+REC01195,Case Management,Central,In Progress,Critical,31,11,True
+REC01196,Case Management,East,Pending,High,10,5,True
+REC01197,Inspections,West,Pending,High,15,11,True
+REC01198,Grant Administration,South,Pending,Critical,42,8,True
+REC01199,Inspections,South,In Progress,High,59,9,True
+REC01200,Inspections,East,Closed,Medium,48,12,True
+REC01201,Inspections,North,Pending,High,44,4,True
+REC01202,Inspections,North,Pending,Medium,18,13,True
+REC01203,Licensing,North,Open,Critical,23,12,True
+REC01204,Licensing,South,Pending,Critical,33,8,True
+REC01205,Citizen Feedback,North,Closed,High,16,8,True
+REC01206,Case Management,Central,Closed,Medium,54,4,True
+REC01207,Inspections,West,Open,High,38,4,True
+REC01208,Citizen Feedback,South,Pending,Low,35,4,True
+REC01209,Case Management,East,Pending,Low,34,12,True
+REC01210,Programme Support,East,Pending,Low,28,3,True
+REC01211,Grant Administration,West,In Progress,Low,2,7,False
+REC01212,Licensing,South,Pending,High,30,10,True
+REC01213,Programme Support,North,Closed,Low,13,4,True
+REC01214,Case Management,North,Closed,Medium,41,7,True
+REC01215,Programme Support,Central,In Progress,Critical,16,10,True
+REC01216,Grant Administration,Central,In Progress,Critical,59,12,True
+REC01217,Case Management,North,Pending,Low,5,7,False
+REC01218,Programme Support,East,Open,Low,55,4,True
+REC01219,Licensing,East,In Progress,Low,28,5,True
+REC01220,Licensing,Central,In Progress,High,53,8,True
+REC01221,Citizen Feedback,West,Pending,Critical,39,13,True
+REC01222,Programme Support,North,Pending,Low,45,13,True
+REC01223,Inspections,Central,In Progress,Medium,20,7,True
+REC01224,Programme Support,Central,Open,Low,24,13,True
+REC01225,Case Management,North,In Progress,Critical,27,6,True
+REC01226,Case Management,North,Pending,Low,30,6,True
+REC01227,Programme Support,East,Pending,Critical,58,7,True
+REC01228,Grant Administration,West,In Progress,Low,45,4,True
+REC01229,Licensing,West,Open,Medium,27,11,True
+REC01230,Case Management,North,In Progress,Low,26,4,True
+REC01231,Licensing,South,In Progress,Medium,7,12,False
+REC01232,Case Management,Central,Pending,Medium,42,4,True
+REC01233,Citizen Feedback,Central,Open,Low,47,12,True
+REC01234,Inspections,North,Closed,Medium,53,11,True
+REC01235,Case Management,South,Open,High,59,5,True
+REC01236,Licensing,East,In Progress,Low,38,12,True
+REC01237,Citizen Feedback,North,In Progress,Low,5,9,False
+REC01238,Case Management,North,In Progress,Medium,23,6,True
+REC01239,Grant Administration,Central,Open,Medium,28,8,True
+REC01240,Inspections,North,Pending,Low,34,6,True
+REC01241,Case Management,North,In Progress,High,53,12,True
+REC01242,Citizen Feedback,North,In Progress,Medium,15,9,True
+REC01243,Grant Administration,Central,Open,Medium,32,3,True
+REC01244,Programme Support,East,Closed,Critical,26,5,True
+REC01245,Citizen Feedback,East,Closed,High,48,5,True
+REC01246,Citizen Feedback,North,Pending,High,31,3,True
+REC01247,Grant Administration,Central,Pending,Low,19,8,True
+REC01248,Citizen Feedback,East,In Progress,High,9,13,False
+REC01249,Grant Administration,East,Open,Low,29,11,True
+REC01250,Case Management,East,In Progress,Critical,54,10,True
+REC01251,Grant Administration,Central,Pending,High,58,13,True
+REC01252,Grant Administration,Central,Open,Medium,51,9,True
+REC01253,Inspections,North,Open,Critical,39,12,True
+REC01254,Grant Administration,West,Pending,Low,4,10,False
+REC01255,Grant Administration,East,Closed,Critical,3,8,False
+REC01256,Programme Support,West,Closed,Low,56,11,True
+REC01257,Case Management,Central,Open,Critical,29,5,True
+REC01258,Inspections,Central,In Progress,Low,52,12,True
+REC01259,Programme Support,Central,Closed,High,11,12,False
+REC01260,Licensing,West,In Progress,Medium,33,11,True
+REC01261,Case Management,Central,Closed,Low,38,6,True
+REC01262,Case Management,North,Closed,Critical,58,9,True
+REC01263,Licensing,Central,In Progress,Low,11,11,False
+REC01264,Grant Administration,South,Pending,Low,27,4,True
+REC01265,Programme Support,West,Closed,Low,33,4,True
+REC01266,Citizen Feedback,South,Closed,Critical,21,11,True
+REC01267,Inspections,Central,In Progress,Medium,39,5,True
+REC01268,Citizen Feedback,North,Pending,High,31,11,True
+REC01269,Licensing,East,Closed,Medium,38,7,True
+REC01270,Case Management,Central,Closed,Low,46,8,True
+REC01271,Case Management,North,Pending,Critical,2,4,False
+REC01272,Inspections,West,Closed,Medium,27,10,True
+REC01273,Case Management,South,Pending,Low,36,13,True
+REC01274,Case Management,South,Pending,High,11,11,False
+REC01275,Inspections,South,In Progress,High,47,4,True
+REC01276,Programme Support,West,Open,High,18,8,True
+REC01277,Programme Support,North,Pending,Low,59,8,True
+REC01278,Inspections,West,In Progress,Critical,1,10,False
+REC01279,Licensing,South,Open,Medium,35,12,True
+REC01280,Case Management,Central,Closed,High,35,7,True
+REC01281,Case Management,East,Open,Low,31,11,True
+REC01282,Licensing,West,Pending,Low,28,3,True
+REC01283,Programme Support,West,Pending,Medium,39,11,True
+REC01284,Grant Administration,North,Pending,High,1,12,False
+REC01285,Grant Administration,North,Pending,Low,25,9,True
+REC01286,Grant Administration,West,Pending,Medium,43,6,True
+REC01287,Programme Support,South,In Progress,Critical,38,5,True
+REC01288,Programme Support,East,Pending,Critical,20,12,True
+REC01289,Licensing,North,In Progress,Critical,3,13,False
+REC01290,Case Management,South,Closed,High,51,8,True
+REC01291,Licensing,Central,Pending,Medium,2,3,False
+REC01292,Licensing,North,Pending,Medium,18,5,True
+REC01293,Programme Support,South,Open,Low,44,4,True
+REC01294,Grant Administration,South,Closed,Low,10,13,False
+REC01295,Citizen Feedback,East,Pending,Low,5,11,False
+REC01296,Case Management,East,Pending,Medium,9,5,True
+REC01297,Programme Support,Central,Closed,Low,2,4,False
+REC01298,Grant Administration,South,In Progress,Medium,34,6,True
+REC01299,Citizen Feedback,South,Pending,Medium,38,4,True
+REC01300,Citizen Feedback,East,Open,Critical,31,3,True
+REC01301,Programme Support,North,Pending,Low,10,8,True
+REC01302,Inspections,North,Open,Critical,50,12,True
+REC01303,Case Management,West,Open,High,12,10,True
+REC01304,Citizen Feedback,East,Pending,High,36,12,True
+REC01305,Programme Support,West,Pending,High,54,12,True
+REC01306,Programme Support,East,Open,Medium,21,4,True
+REC01307,Grant Administration,Central,Closed,Medium,49,11,True
+REC01308,Inspections,South,Closed,Medium,47,5,True
+REC01309,Case Management,Central,Pending,Low,6,10,False
+REC01310,Licensing,East,In Progress,Critical,48,10,True
+REC01311,Grant Administration,South,Closed,Medium,49,5,True
+REC01312,Citizen Feedback,North,Pending,Critical,3,5,False
+REC01313,Citizen Feedback,North,Closed,Critical,10,8,True
+REC01314,Grant Administration,West,In Progress,Critical,5,3,True
+REC01315,Programme Support,East,Pending,Low,46,6,True
+REC01316,Citizen Feedback,East,In Progress,Low,26,3,True
+REC01317,Inspections,North,Pending,High,21,5,True
+REC01318,Case Management,Central,In Progress,High,45,11,True
+REC01319,Inspections,South,Closed,Critical,26,7,True
+REC01320,Citizen Feedback,Central,Closed,High,38,7,True
+REC01321,Licensing,Central,In Progress,Critical,44,13,True
+REC01322,Case Management,North,In Progress,Low,26,6,True
+REC01323,Case Management,North,In Progress,Low,8,5,True
+REC01324,Grant Administration,North,Pending,Low,5,7,False
+REC01325,Grant Administration,West,Closed,Medium,15,13,True
+REC01326,Licensing,Central,Pending,Critical,59,6,True
+REC01327,Programme Support,East,Closed,Low,16,10,True
+REC01328,Case Management,South,Open,Critical,1,6,False
+REC01329,Licensing,West,Pending,High,16,13,True
+REC01330,Grant Administration,East,Closed,High,37,10,True
+REC01331,Grant Administration,Central,Closed,Low,3,8,False
+REC01332,Case Management,North,Pending,Critical,52,13,True
+REC01333,Inspections,Central,Pending,Low,47,7,True
+REC01334,Citizen Feedback,South,Closed,High,31,6,True
+REC01335,Grant Administration,West,Pending,Low,13,6,True
+REC01336,Programme Support,West,In Progress,Critical,56,6,True
+REC01337,Programme Support,South,Pending,High,16,13,True
+REC01338,Grant Administration,East,Pending,Medium,55,11,True
+REC01339,Inspections,East,Pending,High,43,6,True
+REC01340,Inspections,West,Closed,Medium,21,11,True
+REC01341,Licensing,West,In Progress,Low,2,12,False
+REC01342,Programme Support,North,Open,Low,54,8,True
+REC01343,Licensing,East,Open,Critical,27,12,True
+REC01344,Programme Support,South,In Progress,Medium,38,9,True
+REC01345,Citizen Feedback,East,In Progress,Low,26,12,True
+REC01346,Citizen Feedback,North,In Progress,Medium,58,5,True
+REC01347,Case Management,West,Closed,Low,59,10,True
+REC01348,Licensing,West,Open,High,38,5,True
+REC01349,Grant Administration,North,In Progress,Low,46,3,True
+REC01350,Licensing,South,Closed,Critical,25,12,True
+REC01351,Grant Administration,West,Open,High,11,7,True
+REC01352,Inspections,Central,Pending,Critical,8,4,True
+REC01353,Licensing,West,Closed,High,8,12,False
+REC01354,Inspections,Central,Open,Medium,33,8,True
+REC01355,Citizen Feedback,North,Closed,Critical,53,12,True
+REC01356,Citizen Feedback,North,Open,Low,7,11,False
+REC01357,Case Management,West,Open,Medium,38,3,True
+REC01358,Licensing,East,Pending,Low,21,6,True
+REC01359,Inspections,Central,Closed,High,8,3,True
+REC01360,Grant Administration,South,In Progress,High,51,3,True
+REC01361,Citizen Feedback,West,Pending,Low,54,10,True
+REC01362,Citizen Feedback,South,Pending,Low,21,13,True
+REC01363,Grant Administration,West,Open,Medium,56,4,True
+REC01364,Inspections,East,In Progress,Low,20,3,True
+REC01365,Inspections,East,Closed,Critical,8,13,False
+REC01366,Licensing,East,In Progress,Critical,58,10,True
+REC01367,Licensing,East,In Progress,Low,46,6,True
+REC01368,Programme Support,North,In Progress,Critical,31,5,True
+REC01369,Programme Support,North,In Progress,Low,50,6,True
+REC01370,Case Management,Central,In Progress,Medium,57,13,True
+REC01371,Citizen Feedback,South,Open,Critical,29,7,True
+REC01372,Licensing,West,Open,Critical,48,3,True
+REC01373,Inspections,West,Pending,Low,9,13,False
+REC01374,Grant Administration,North,Open,Critical,15,3,True
+REC01375,Inspections,West,Pending,High,30,5,True
+REC01376,Citizen Feedback,North,Pending,Medium,26,8,True
+REC01377,Programme Support,Central,Closed,Medium,10,3,True
+REC01378,Inspections,South,In Progress,Critical,29,13,True
+REC01379,Case Management,Central,Open,Critical,54,4,True
+REC01380,Citizen Feedback,East,Closed,High,16,9,True
+REC01381,Programme Support,East,Open,High,36,3,True
+REC01382,Grant Administration,East,Pending,Critical,20,9,True
+REC01383,Programme Support,Central,Open,Critical,45,6,True
+REC01384,Case Management,West,In Progress,High,54,12,True
+REC01385,Citizen Feedback,South,Pending,Low,37,8,True
+REC01386,Grant Administration,East,Pending,High,22,10,True
+REC01387,Case Management,East,Closed,Low,7,11,False
+REC01388,Programme Support,East,In Progress,Medium,23,8,True
+REC01389,Case Management,South,Pending,Medium,41,13,True
+REC01390,Citizen Feedback,East,In Progress,High,40,11,True
+REC01391,Licensing,South,Open,Low,29,6,True
+REC01392,Case Management,East,In Progress,High,16,8,True
+REC01393,Case Management,Central,Pending,High,38,10,True
+REC01394,Programme Support,Central,Closed,Low,28,11,True
+REC01395,Programme Support,South,Pending,High,48,5,True
+REC01396,Grant Administration,Central,In Progress,Medium,38,4,True
+REC01397,Programme Support,South,In Progress,Critical,31,8,True
+REC01398,Inspections,Central,Pending,Critical,14,6,True
+REC01399,Citizen Feedback,Central,In Progress,High,53,3,True
+REC01400,Citizen Feedback,South,Open,Low,33,10,True
+REC01401,Licensing,West,Pending,Low,57,11,True
+REC01402,Licensing,Central,Closed,Medium,9,11,False
+REC01403,Citizen Feedback,East,Pending,Low,57,4,True
+REC01404,Licensing,West,Open,Low,27,11,True
+REC01405,Grant Administration,South,Open,Medium,24,9,True
+REC01406,Programme Support,West,Open,High,13,7,True
+REC01407,Citizen Feedback,North,Open,Critical,26,9,True
+REC01408,Licensing,North,Open,Medium,29,11,True
+REC01409,Citizen Feedback,Central,Closed,High,51,10,True
+REC01410,Inspections,Central,In Progress,Medium,49,8,True
+REC01411,Case Management,East,Open,High,43,6,True
+REC01412,Programme Support,West,Open,Medium,28,3,True
+REC01413,Citizen Feedback,North,Pending,High,28,8,True
+REC01414,Case Management,Central,Closed,Medium,8,5,True
+REC01415,Licensing,West,Closed,High,23,8,True
+REC01416,Case Management,Central,In Progress,Medium,29,8,True
+REC01417,Programme Support,Central,Closed,Critical,5,6,False
+REC01418,Citizen Feedback,North,Pending,Critical,42,4,True
+REC01419,Inspections,North,Pending,Low,7,11,False
+REC01420,Licensing,Central,In Progress,High,42,4,True
+REC01421,Citizen Feedback,South,Pending,Medium,36,5,True
+REC01422,Programme Support,Central,Open,High,41,12,True
+REC01423,Licensing,Central,Open,Critical,27,3,True
+REC01424,Grant Administration,East,Pending,High,58,9,True
+REC01425,Case Management,East,In Progress,Medium,46,3,True
+REC01426,Programme Support,East,Closed,High,2,13,False
+REC01427,Grant Administration,South,In Progress,Medium,25,11,True
+REC01428,Citizen Feedback,South,Closed,Critical,9,13,False
+REC01429,Inspections,Central,Pending,Critical,53,13,True
+REC01430,Licensing,East,Pending,Critical,27,3,True
+REC01431,Case Management,South,Open,Low,1,7,False
+REC01432,Licensing,North,Closed,Critical,23,9,True
+REC01433,Citizen Feedback,Central,In Progress,High,10,5,True
+REC01434,Licensing,West,Pending,Low,42,11,True
+REC01435,Case Management,Central,In Progress,Critical,52,10,True
+REC01436,Citizen Feedback,West,Open,High,25,5,True
+REC01437,Licensing,East,Closed,High,54,7,True
+REC01438,Inspections,West,Closed,High,3,9,False
+REC01439,Programme Support,East,Pending,Medium,6,6,False
+REC01440,Citizen Feedback,North,Closed,Low,58,7,True
+REC01441,Programme Support,West,Pending,High,6,5,True
+REC01442,Citizen Feedback,Central,Open,Medium,53,11,True
+REC01443,Inspections,East,Closed,Critical,2,12,False
+REC01444,Programme Support,Central,Pending,High,58,11,True
+REC01445,Grant Administration,South,In Progress,Medium,58,9,True
+REC01446,Case Management,East,Pending,High,18,12,True
+REC01447,Grant Administration,West,Closed,Low,23,4,True
+REC01448,Licensing,East,Open,Low,2,9,False
+REC01449,Inspections,Central,Closed,Critical,12,9,True
+REC01450,Grant Administration,North,Closed,High,22,13,True
+REC01451,Citizen Feedback,East,Pending,Medium,37,7,True
+REC01452,Licensing,West,In Progress,Critical,20,11,True
+REC01453,Licensing,South,Closed,High,39,13,True
+REC01454,Grant Administration,North,In Progress,Critical,24,5,True
+REC01455,Grant Administration,South,Pending,Medium,48,6,True
+REC01456,Inspections,East,In Progress,Critical,20,3,True
+REC01457,Case Management,Central,Pending,Critical,1,8,False
+REC01458,Grant Administration,Central,Open,Critical,1,6,False
+REC01459,Grant Administration,West,In Progress,High,17,3,True
+REC01460,Programme Support,Central,In Progress,Medium,59,4,True
+REC01461,Citizen Feedback,North,Open,Low,1,5,False
+REC01462,Programme Support,Central,In Progress,High,53,11,True
+REC01463,Programme Support,West,Open,Low,52,10,True
+REC01464,Licensing,East,Closed,Low,45,9,True
+REC01465,Case Management,East,Pending,High,30,13,True
+REC01466,Citizen Feedback,Central,Open,High,41,6,True
+REC01467,Inspections,South,In Progress,Medium,47,3,True
+REC01468,Inspections,East,Open,Medium,3,10,False
+REC01469,Grant Administration,Central,In Progress,Critical,46,6,True
+REC01470,Grant Administration,West,Closed,Low,55,5,True
+REC01471,Inspections,Central,Open,Medium,11,11,False
+REC01472,Grant Administration,East,Closed,Critical,24,12,True
+REC01473,Case Management,West,Pending,Medium,22,6,True
+REC01474,Programme Support,Central,In Progress,High,44,6,True
+REC01475,Grant Administration,North,In Progress,Medium,45,11,True
+REC01476,Licensing,West,Closed,Low,26,13,True
+REC01477,Grant Administration,North,Pending,Medium,13,4,True
+REC01478,Citizen Feedback,South,Open,Low,1,7,False
+REC01479,Case Management,West,Open,High,24,6,True
+REC01480,Citizen Feedback,North,In Progress,Low,10,11,False
+REC01481,Citizen Feedback,East,Closed,Medium,35,7,True
+REC01482,Licensing,East,Closed,Critical,24,11,True
+REC01483,Case Management,South,Open,High,28,13,True
+REC01484,Case Management,West,Pending,Medium,36,11,True
+REC01485,Case Management,West,Pending,High,16,4,True
+REC01486,Case Management,West,Open,High,40,11,True
+REC01487,Case Management,South,Open,Medium,16,5,True
+REC01488,Licensing,West,Closed,Medium,59,6,True
+REC01489,Grant Administration,East,Pending,Critical,17,3,True
+REC01490,Citizen Feedback,North,Open,High,51,3,True
+REC01491,Case Management,East,Open,High,54,3,True
+REC01492,Grant Administration,East,In Progress,Medium,15,11,True
+REC01493,Grant Administration,North,Open,Low,16,13,True
+REC01494,Citizen Feedback,East,Open,Medium,15,10,True
+REC01495,Licensing,South,Pending,High,57,7,True
+REC01496,Inspections,North,Closed,Medium,34,7,True
+REC01497,Inspections,East,Pending,Critical,11,11,False
+REC01498,Grant Administration,Central,Closed,Low,1,5,False
+REC01499,Programme Support,East,In Progress,Medium,15,5,True
+REC01500,Programme Support,South,Open,Critical,26,9,True
+REC01501,Citizen Feedback,West,In Progress,High,51,11,True
+REC01502,Inspections,East,Closed,Medium,4,8,False
+REC01503,Grant Administration,West,Pending,High,43,4,True
+REC01504,Licensing,Central,Pending,Critical,5,3,True
+REC01505,Inspections,East,In Progress,High,35,4,True
+REC01506,Grant Administration,North,Closed,Critical,13,3,True
+REC01507,Grant Administration,West,In Progress,Critical,10,12,False
+REC01508,Case Management,Central,In Progress,Critical,11,12,False
+REC01509,Licensing,North,Open,Medium,18,11,True
+REC01510,Case Management,North,In Progress,High,34,12,True
+REC01511,Citizen Feedback,North,Open,High,39,10,True
+REC01512,Case Management,North,Open,Low,41,9,True
+REC01513,Case Management,East,Pending,Low,42,5,True
+REC01514,Inspections,East,Open,Low,50,10,True
+REC01515,Programme Support,East,Open,Low,23,4,True
+REC01516,Grant Administration,Central,Pending,High,7,4,True
+REC01517,Licensing,Central,In Progress,Critical,59,13,True
+REC01518,Case Management,Central,Closed,Critical,39,12,True
+REC01519,Licensing,South,Closed,Medium,3,5,False
+REC01520,Programme Support,Central,Closed,Critical,12,9,True
+REC01521,Programme Support,East,In Progress,High,7,3,True
+REC01522,Case Management,East,Open,High,49,10,True
+REC01523,Citizen Feedback,South,Closed,High,26,9,True
+REC01524,Case Management,South,In Progress,Medium,33,6,True
+REC01525,Inspections,Central,Open,Low,37,7,True
+REC01526,Grant Administration,West,Pending,Critical,48,12,True
+REC01527,Citizen Feedback,South,Closed,High,15,3,True
+REC01528,Case Management,North,Open,High,2,6,False
+REC01529,Licensing,East,Closed,Low,41,3,True
+REC01530,Citizen Feedback,North,Closed,High,7,3,True
+REC01531,Citizen Feedback,East,Closed,Critical,32,12,True
+REC01532,Case Management,East,Open,Medium,4,3,True
+REC01533,Citizen Feedback,South,In Progress,High,20,9,True
+REC01534,Licensing,South,Open,Critical,50,9,True
+REC01535,Programme Support,North,Closed,High,53,6,True
+REC01536,Citizen Feedback,East,Open,Low,36,4,True
+REC01537,Programme Support,North,Pending,High,32,5,True
+REC01538,Licensing,West,In Progress,High,28,10,True
+REC01539,Case Management,North,Open,Medium,13,10,True
+REC01540,Grant Administration,Central,Pending,Low,1,13,False
+REC01541,Citizen Feedback,North,In Progress,Low,56,13,True
+REC01542,Grant Administration,Central,Pending,Medium,35,8,True
+REC01543,Licensing,Central,In Progress,High,48,12,True
+REC01544,Citizen Feedback,Central,Open,Critical,30,11,True
+REC01545,Programme Support,West,Pending,Low,54,13,True
+REC01546,Inspections,North,Closed,Low,36,11,True
+REC01547,Grant Administration,North,Pending,High,57,6,True
+REC01548,Citizen Feedback,West,In Progress,High,55,3,True
+REC01549,Grant Administration,East,Open,Low,25,3,True
+REC01550,Citizen Feedback,South,In Progress,High,16,12,True
+REC01551,Case Management,North,Pending,Critical,58,7,True
+REC01552,Programme Support,South,Pending,Low,19,4,True
+REC01553,Grant Administration,West,Closed,Critical,1,8,False
+REC01554,Inspections,East,Open,Critical,5,9,False
+REC01555,Inspections,East,Open,High,51,3,True
+REC01556,Licensing,East,Pending,Critical,22,8,True
+REC01557,Citizen Feedback,West,Open,High,24,10,True
+REC01558,Grant Administration,Central,Closed,Medium,43,7,True
+REC01559,Licensing,Central,In Progress,High,45,9,True
+REC01560,Grant Administration,South,Open,Critical,52,12,True
+REC01561,Citizen Feedback,Central,Pending,Medium,37,8,True
+REC01562,Inspections,Central,In Progress,High,53,6,True
+REC01563,Case Management,East,In Progress,Critical,36,9,True
+REC01564,Inspections,East,Closed,Low,36,12,True
+REC01565,Licensing,South,Pending,Low,4,11,False
+REC01566,Programme Support,North,Open,High,36,12,True
+REC01567,Case Management,South,Pending,High,52,12,True
+REC01568,Licensing,South,In Progress,Low,53,9,True
+REC01569,Citizen Feedback,West,Pending,Critical,18,7,True
+REC01570,Case Management,West,Open,Critical,50,9,True
+REC01571,Licensing,South,Open,Critical,16,5,True
+REC01572,Citizen Feedback,South,Closed,High,41,4,True
+REC01573,Inspections,South,Open,Medium,18,13,True
+REC01574,Programme Support,Central,Open,Medium,22,7,True
+REC01575,Citizen Feedback,West,Pending,Medium,2,6,False
+REC01576,Grant Administration,South,Pending,Medium,21,7,True
+REC01577,Citizen Feedback,East,In Progress,Medium,36,10,True
+REC01578,Citizen Feedback,East,Closed,High,44,6,True
+REC01579,Programme Support,Central,Pending,High,39,11,True
+REC01580,Grant Administration,Central,Open,Medium,47,9,True
+REC01581,Licensing,North,In Progress,High,39,12,True
+REC01582,Licensing,North,Pending,High,29,9,True
+REC01583,Citizen Feedback,North,Closed,Medium,54,10,True
+REC01584,Grant Administration,Central,Closed,Critical,26,8,True
+REC01585,Grant Administration,Central,In Progress,High,21,10,True
+REC01586,Programme Support,Central,In Progress,Critical,17,5,True
+REC01587,Inspections,East,In Progress,High,16,12,True
+REC01588,Licensing,Central,In Progress,High,31,12,True
+REC01589,Programme Support,East,In Progress,Medium,51,3,True
+REC01590,Case Management,North,Open,High,9,8,True
+REC01591,Licensing,North,Open,Low,31,3,True
+REC01592,Programme Support,North,Pending,Low,14,11,True
+REC01593,Licensing,South,Closed,Medium,49,4,True
+REC01594,Inspections,South,Open,Critical,37,13,True
+REC01595,Case Management,West,Open,Critical,2,4,False
+REC01596,Inspections,West,Open,Critical,52,9,True
+REC01597,Case Management,West,Pending,Low,48,4,True
+REC01598,Citizen Feedback,South,In Progress,Critical,46,12,True
+REC01599,Programme Support,South,Pending,Critical,14,10,True
+REC01600,Case Management,West,Closed,Medium,59,8,True
+REC01601,Inspections,West,Closed,Critical,33,9,True
+REC01602,Licensing,Central,Closed,Low,35,9,True
+REC01603,Case Management,West,Closed,Low,58,8,True
+REC01604,Programme Support,Central,Open,Low,39,12,True
+REC01605,Case Management,East,Open,Medium,58,13,True
+REC01606,Grant Administration,South,Pending,Medium,47,11,True
+REC01607,Licensing,West,In Progress,High,51,11,True
+REC01608,Programme Support,South,Closed,Critical,20,9,True
+REC01609,Programme Support,South,Pending,Medium,2,11,False
+REC01610,Citizen Feedback,South,Open,Low,51,12,True
+REC01611,Inspections,East,Open,Low,41,5,True
+REC01612,Citizen Feedback,North,In Progress,Medium,19,5,True
+REC01613,Programme Support,West,In Progress,Medium,59,3,True
+REC01614,Licensing,North,In Progress,Medium,37,7,True
+REC01615,Case Management,North,Pending,High,18,6,True
+REC01616,Case Management,North,Open,Low,16,4,True
+REC01617,Licensing,South,Open,High,4,11,False
+REC01618,Programme Support,Central,In Progress,High,12,5,True
+REC01619,Case Management,South,Closed,Critical,29,10,True
+REC01620,Case Management,South,In Progress,Low,7,8,False
+REC01621,Case Management,North,Pending,Low,14,7,True
+REC01622,Inspections,South,In Progress,Medium,55,3,True
+REC01623,Inspections,North,In Progress,Medium,12,6,True
+REC01624,Grant Administration,Central,Pending,Critical,35,5,True
+REC01625,Citizen Feedback,West,In Progress,High,5,3,True
+REC01626,Licensing,North,Open,Medium,17,7,True
+REC01627,Licensing,Central,Closed,Medium,58,8,True
+REC01628,Licensing,West,In Progress,Low,42,4,True
+REC01629,Grant Administration,East,Pending,Low,32,5,True
+REC01630,Inspections,North,Closed,Medium,10,13,False
+REC01631,Programme Support,North,Pending,Low,43,8,True
+REC01632,Programme Support,East,Closed,Critical,17,6,True
+REC01633,Grant Administration,East,Closed,Medium,5,11,False
+REC01634,Programme Support,North,In Progress,Low,45,7,True
+REC01635,Licensing,East,Open,Critical,42,6,True
+REC01636,Citizen Feedback,South,In Progress,Low,9,4,True
+REC01637,Case Management,West,Pending,Low,49,8,True
+REC01638,Inspections,West,Pending,Low,33,12,True
+REC01639,Inspections,West,Closed,Medium,36,4,True
+REC01640,Grant Administration,South,Closed,High,36,9,True
+REC01641,Inspections,East,Open,Low,18,5,True
+REC01642,Licensing,Central,In Progress,Critical,9,11,False
+REC01643,Programme Support,East,Pending,Medium,57,13,True
+REC01644,Licensing,North,Closed,Medium,29,7,True
+REC01645,Grant Administration,West,Open,Critical,50,10,True
+REC01646,Licensing,East,Pending,Low,14,13,True
+REC01647,Programme Support,Central,Closed,High,25,8,True
+REC01648,Citizen Feedback,North,Pending,Low,15,12,True
+REC01649,Grant Administration,South,Open,Critical,6,10,False
+REC01650,Citizen Feedback,South,Open,Medium,56,13,True
+REC01651,Case Management,Central,Pending,High,42,5,True
+REC01652,Citizen Feedback,North,In Progress,Medium,29,5,True
+REC01653,Case Management,West,Pending,Critical,15,7,True
+REC01654,Case Management,East,Closed,Low,29,13,True
+REC01655,Citizen Feedback,North,In Progress,High,4,12,False
+REC01656,Grant Administration,South,Closed,Medium,18,5,True
+REC01657,Programme Support,Central,Pending,Medium,50,10,True
+REC01658,Licensing,Central,In Progress,Medium,57,12,True
+REC01659,Licensing,East,Closed,Low,49,10,True
+REC01660,Programme Support,Central,Pending,High,44,4,True
+REC01661,Case Management,Central,Pending,Low,39,6,True
+REC01662,Case Management,North,In Progress,Low,16,12,True
+REC01663,Grant Administration,West,Pending,Low,11,3,True
+REC01664,Inspections,East,Open,Critical,14,6,True
+REC01665,Citizen Feedback,North,Closed,Critical,3,13,False
+REC01666,Case Management,West,Closed,Critical,51,6,True
+REC01667,Licensing,North,Pending,High,50,12,True
+REC01668,Grant Administration,North,Pending,Low,42,11,True
+REC01669,Citizen Feedback,Central,Open,Low,38,5,True
+REC01670,Grant Administration,West,In Progress,Critical,45,4,True
+REC01671,Citizen Feedback,East,Pending,Low,42,11,True
+REC01672,Citizen Feedback,East,Pending,Low,18,11,True
+REC01673,Programme Support,West,Pending,Medium,58,3,True
+REC01674,Case Management,Central,Pending,Low,20,8,True
+REC01675,Grant Administration,South,Closed,Medium,58,12,True
+REC01676,Grant Administration,North,Pending,Low,48,10,True
+REC01677,Programme Support,Central,Closed,High,25,5,True
+REC01678,Licensing,West,Pending,Critical,57,13,True
+REC01679,Licensing,North,In Progress,Medium,38,11,True
+REC01680,Case Management,East,Open,Critical,13,4,True
+REC01681,Case Management,South,In Progress,Medium,4,8,False
+REC01682,Inspections,East,Pending,Medium,55,3,True
+REC01683,Programme Support,West,Pending,Medium,14,9,True
+REC01684,Licensing,North,Pending,High,33,5,True
+REC01685,Citizen Feedback,West,In Progress,Low,28,9,True
+REC01686,Grant Administration,North,Pending,Medium,52,6,True
+REC01687,Case Management,Central,In Progress,High,37,11,True
+REC01688,Grant Administration,South,Closed,Medium,8,7,True
+REC01689,Grant Administration,Central,Open,Low,44,5,True
+REC01690,Inspections,Central,Open,Medium,34,10,True
+REC01691,Licensing,West,In Progress,High,44,8,True
+REC01692,Case Management,South,Closed,Low,5,4,True
+REC01693,Grant Administration,North,In Progress,High,54,5,True
+REC01694,Case Management,North,Closed,Low,5,10,False
+REC01695,Citizen Feedback,East,Pending,Low,31,12,True
+REC01696,Inspections,North,Closed,Critical,45,9,True
+REC01697,Citizen Feedback,West,Closed,Critical,9,12,False
+REC01698,Case Management,Central,Closed,Critical,42,8,True
+REC01699,Case Management,Central,Open,Low,32,3,True
+REC01700,Licensing,Central,Closed,Medium,33,11,True
+REC01701,Grant Administration,South,Pending,High,3,5,False
+REC01702,Grant Administration,North,Pending,High,30,7,True
+REC01703,Citizen Feedback,West,Pending,High,50,9,True
+REC01704,Inspections,South,Closed,Critical,12,9,True
+REC01705,Programme Support,East,In Progress,Low,29,5,True
+REC01706,Grant Administration,West,In Progress,Critical,3,6,False
+REC01707,Licensing,West,Pending,Medium,26,12,True
+REC01708,Citizen Feedback,West,Open,Low,57,9,True
+REC01709,Citizen Feedback,Central,In Progress,High,30,10,True
+REC01710,Programme Support,West,Closed,Critical,9,4,True
+REC01711,Licensing,North,In Progress,Critical,26,11,True
+REC01712,Inspections,West,Pending,Medium,2,9,False
+REC01713,Licensing,Central,Open,Medium,3,10,False
+REC01714,Inspections,West,In Progress,Critical,46,8,True
+REC01715,Licensing,East,In Progress,Medium,4,8,False
+REC01716,Licensing,East,Pending,High,25,11,True
+REC01717,Case Management,Central,Open,Medium,51,6,True
+REC01718,Citizen Feedback,North,Open,Medium,13,13,False
+REC01719,Licensing,North,Pending,Critical,39,13,True
+REC01720,Programme Support,South,Closed,Critical,44,7,True
+REC01721,Licensing,Central,In Progress,Low,35,11,True
+REC01722,Grant Administration,West,Closed,Low,55,3,True
+REC01723,Citizen Feedback,Central,In Progress,Critical,23,6,True
+REC01724,Grant Administration,South,In Progress,Medium,9,9,False
+REC01725,Citizen Feedback,Central,Closed,Medium,2,13,False
+REC01726,Grant Administration,Central,Pending,Low,54,11,True
+REC01727,Licensing,South,Pending,Low,41,13,True
+REC01728,Licensing,North,In Progress,Low,44,12,True
+REC01729,Case Management,West,Pending,High,31,8,True
+REC01730,Programme Support,South,In Progress,High,44,10,True
+REC01731,Grant Administration,East,Pending,Low,47,11,True
+REC01732,Inspections,North,In Progress,Medium,2,12,False
+REC01733,Case Management,East,Pending,Low,32,6,True
+REC01734,Grant Administration,North,Open,High,18,3,True
+REC01735,Grant Administration,West,Closed,Medium,13,10,True
+REC01736,Case Management,West,Open,High,46,4,True
+REC01737,Licensing,Central,Closed,Medium,5,13,False
+REC01738,Grant Administration,East,Closed,High,58,3,True
+REC01739,Licensing,North,In Progress,Medium,42,9,True
+REC01740,Case Management,West,Closed,Medium,44,12,True
+REC01741,Licensing,South,Open,Medium,10,11,False
+REC01742,Citizen Feedback,West,Open,Medium,56,13,True
+REC01743,Inspections,South,Pending,Critical,43,11,True
+REC01744,Grant Administration,North,Open,High,25,5,True
+REC01745,Programme Support,West,Pending,High,34,8,True
+REC01746,Inspections,West,Closed,Critical,37,9,True
+REC01747,Licensing,North,Open,Medium,30,12,True
+REC01748,Grant Administration,West,Closed,Medium,7,11,False
+REC01749,Licensing,South,Open,High,6,4,True
+REC01750,Citizen Feedback,West,Open,Critical,54,10,True
+REC01751,Case Management,East,Pending,Medium,55,9,True
+REC01752,Grant Administration,Central,Closed,Medium,3,6,False
+REC01753,Citizen Feedback,South,Open,Medium,13,4,True
+REC01754,Citizen Feedback,East,In Progress,Low,3,10,False
+REC01755,Grant Administration,North,Closed,Critical,26,13,True
+REC01756,Licensing,South,Closed,Medium,57,7,True
+REC01757,Programme Support,Central,Closed,Low,24,8,True
+REC01758,Citizen Feedback,Central,Pending,Critical,53,13,True
+REC01759,Inspections,North,In Progress,Medium,6,9,False
+REC01760,Citizen Feedback,North,Closed,High,43,12,True
+REC01761,Programme Support,South,Open,Low,58,3,True
+REC01762,Licensing,West,Open,Low,49,10,True
+REC01763,Licensing,North,Pending,Medium,42,6,True
+REC01764,Inspections,West,Open,Medium,12,11,True
+REC01765,Citizen Feedback,East,Closed,Low,49,3,True
+REC01766,Licensing,Central,Open,High,36,13,True
+REC01767,Programme Support,West,Closed,High,2,4,False
+REC01768,Grant Administration,Central,Open,Critical,11,8,True
+REC01769,Case Management,West,In Progress,Medium,39,13,True
+REC01770,Case Management,East,Pending,High,34,12,True
+REC01771,Case Management,North,Pending,Critical,26,13,True
+REC01772,Citizen Feedback,East,In Progress,High,18,3,True
+REC01773,Inspections,North,In Progress,Medium,21,6,True
+REC01774,Licensing,North,Pending,Critical,36,10,True
+REC01775,Grant Administration,Central,In Progress,Critical,40,12,True
+REC01776,Programme Support,East,Closed,Critical,52,7,True
+REC01777,Grant Administration,West,Open,High,46,11,True
+REC01778,Programme Support,East,Pending,Medium,44,13,True
+REC01779,Citizen Feedback,Central,In Progress,Critical,22,13,True
+REC01780,Case Management,North,Closed,Low,53,8,True
+REC01781,Citizen Feedback,Central,Pending,Medium,59,3,True
+REC01782,Inspections,South,In Progress,Low,30,8,True
+REC01783,Inspections,South,Pending,Low,50,8,True
+REC01784,Programme Support,West,In Progress,Critical,43,8,True
+REC01785,Licensing,Central,Pending,Critical,30,10,True
+REC01786,Licensing,West,Closed,High,8,8,False
+REC01787,Programme Support,West,Closed,High,34,7,True
+REC01788,Inspections,South,Open,High,57,13,True
+REC01789,Inspections,West,Pending,Medium,47,4,True
+REC01790,Inspections,South,Open,High,9,6,True
+REC01791,Citizen Feedback,North,Pending,Low,51,12,True
+REC01792,Inspections,Central,In Progress,High,20,7,True
+REC01793,Grant Administration,West,In Progress,Critical,40,12,True
+REC01794,Case Management,South,Open,High,25,6,True
+REC01795,Inspections,East,Pending,Medium,19,4,True
+REC01796,Programme Support,West,Open,Medium,5,9,False
+REC01797,Case Management,North,Closed,Low,11,12,False
+REC01798,Citizen Feedback,North,Open,Medium,15,12,True
+REC01799,Programme Support,East,Open,High,8,4,True
+REC01800,Case Management,South,In Progress,Critical,19,3,True
+REC01801,Programme Support,West,Open,Medium,23,7,True
+REC01802,Citizen Feedback,South,Pending,Low,27,3,True
+REC01803,Grant Administration,North,In Progress,High,40,3,True
+REC01804,Citizen Feedback,South,Open,Low,32,3,True
+REC01805,Citizen Feedback,North,Closed,Medium,26,8,True
+REC01806,Programme Support,South,Open,Medium,27,11,True
+REC01807,Licensing,East,Open,Low,19,12,True
+REC01808,Inspections,Central,Open,High,50,13,True
+REC01809,Inspections,East,In Progress,Medium,42,3,True
+REC01810,Grant Administration,East,Pending,Critical,29,7,True
+REC01811,Grant Administration,Central,Closed,Medium,39,11,True
+REC01812,Inspections,Central,Open,High,41,11,True
+REC01813,Licensing,West,Pending,Medium,33,3,True
+REC01814,Inspections,West,Pending,Low,19,10,True
+REC01815,Licensing,East,In Progress,Medium,37,3,True
+REC01816,Grant Administration,East,Closed,Medium,19,10,True
+REC01817,Case Management,North,In Progress,High,33,3,True
+REC01818,Programme Support,North,Pending,Low,47,7,True
+REC01819,Grant Administration,West,Pending,High,16,10,True
+REC01820,Grant Administration,West,Pending,Medium,23,8,True
+REC01821,Citizen Feedback,North,In Progress,Critical,7,11,False
+REC01822,Citizen Feedback,North,Closed,Medium,26,3,True
+REC01823,Citizen Feedback,South,Open,High,32,11,True
+REC01824,Programme Support,South,In Progress,Critical,12,3,True
+REC01825,Citizen Feedback,North,Pending,High,8,12,False
+REC01826,Licensing,South,In Progress,High,5,12,False
+REC01827,Inspections,Central,Pending,Low,42,5,True
+REC01828,Case Management,West,Open,Critical,28,3,True
+REC01829,Grant Administration,West,Open,Medium,53,5,True
+REC01830,Licensing,North,Closed,High,5,13,False
+REC01831,Case Management,East,Pending,Medium,49,4,True
+REC01832,Licensing,North,Closed,Low,26,4,True
+REC01833,Licensing,South,Closed,Low,5,11,False
+REC01834,Grant Administration,East,Open,Critical,22,10,True
+REC01835,Inspections,South,In Progress,Low,15,3,True
+REC01836,Citizen Feedback,Central,In Progress,Low,13,6,True
+REC01837,Programme Support,South,Closed,Medium,28,3,True
+REC01838,Inspections,Central,Open,Low,33,3,True
+REC01839,Programme Support,Central,Pending,Low,43,6,True
+REC01840,Grant Administration,South,In Progress,High,23,4,True
+REC01841,Grant Administration,South,Closed,Low,33,5,True
+REC01842,Grant Administration,Central,In Progress,High,43,13,True
+REC01843,Case Management,East,In Progress,Low,18,11,True
+REC01844,Programme Support,Central,Pending,Low,50,4,True
+REC01845,Inspections,West,Open,Critical,53,6,True
+REC01846,Inspections,Central,Pending,Critical,30,3,True
+REC01847,Licensing,East,Open,High,26,4,True
+REC01848,Licensing,West,In Progress,Low,16,7,True
+REC01849,Licensing,North,Closed,Medium,13,12,True
+REC01850,Grant Administration,North,Pending,Critical,39,3,True
+REC01851,Inspections,East,Open,Medium,33,13,True
+REC01852,Programme Support,Central,In Progress,Critical,26,9,True
+REC01853,Grant Administration,South,Open,Critical,48,6,True
+REC01854,Case Management,East,Open,Low,1,8,False
+REC01855,Licensing,West,Open,Critical,49,10,True
+REC01856,Grant Administration,West,In Progress,Medium,38,8,True
+REC01857,Grant Administration,North,Closed,Critical,2,4,False
+REC01858,Case Management,West,Closed,High,49,3,True
+REC01859,Citizen Feedback,East,Closed,Low,6,10,False
+REC01860,Inspections,West,Open,Low,46,10,True
+REC01861,Programme Support,East,In Progress,High,50,11,True
+REC01862,Citizen Feedback,South,Open,High,38,8,True
+REC01863,Licensing,North,Closed,High,42,3,True
+REC01864,Grant Administration,West,Closed,Critical,24,11,True
+REC01865,Case Management,East,In Progress,Low,18,5,True
+REC01866,Case Management,Central,Open,High,27,13,True
+REC01867,Inspections,North,Pending,Critical,41,8,True
+REC01868,Citizen Feedback,South,Pending,High,8,12,False
+REC01869,Inspections,East,Closed,Medium,28,12,True
+REC01870,Grant Administration,South,In Progress,Medium,10,13,False
+REC01871,Inspections,South,Open,Low,17,11,True
+REC01872,Programme Support,West,Open,Critical,55,13,True
+REC01873,Case Management,West,Closed,Medium,29,5,True
+REC01874,Case Management,East,Closed,Medium,58,7,True
+REC01875,Licensing,Central,Open,Critical,6,7,False
+REC01876,Licensing,East,Open,High,14,12,True
+REC01877,Grant Administration,Central,Closed,Critical,22,9,True
+REC01878,Programme Support,South,Open,High,54,6,True
+REC01879,Citizen Feedback,North,Pending,Medium,6,13,False
+REC01880,Inspections,East,Closed,Medium,26,6,True
+REC01881,Grant Administration,East,Open,Medium,39,9,True
+REC01882,Licensing,Central,Closed,Low,12,11,True
+REC01883,Inspections,South,In Progress,Low,35,13,True
+REC01884,Licensing,South,Closed,Low,14,6,True
+REC01885,Inspections,Central,Closed,Critical,22,6,True
+REC01886,Citizen Feedback,South,In Progress,Medium,51,8,True
+REC01887,Grant Administration,West,Pending,Medium,23,8,True
+REC01888,Inspections,North,Open,Critical,48,9,True
+REC01889,Programme Support,East,In Progress,Low,7,3,True
+REC01890,Case Management,North,Closed,Critical,40,13,True
+REC01891,Programme Support,East,Open,Low,50,5,True
+REC01892,Programme Support,West,In Progress,Medium,25,11,True
+REC01893,Case Management,South,Open,High,13,8,True
+REC01894,Programme Support,Central,Open,Low,21,8,True
+REC01895,Inspections,West,In Progress,Medium,41,7,True
+REC01896,Inspections,North,Open,Medium,10,13,False
+REC01897,Inspections,Central,Pending,High,53,5,True
+REC01898,Case Management,South,In Progress,Medium,55,13,True
+REC01899,Programme Support,West,Pending,Medium,59,7,True
+REC01900,Case Management,Central,Closed,Low,9,3,True
+REC01901,Inspections,West,Open,Low,15,5,True
+REC01902,Programme Support,West,Closed,High,52,6,True
+REC01903,Programme Support,South,Closed,High,2,7,False
+REC01904,Licensing,East,Open,Medium,25,12,True
+REC01905,Licensing,Central,In Progress,Low,13,11,True
+REC01906,Citizen Feedback,South,Open,High,34,6,True
+REC01907,Grant Administration,West,Closed,High,51,5,True
+REC01908,Licensing,South,Closed,Critical,58,12,True
+REC01909,Case Management,East,In Progress,High,34,3,True
+REC01910,Licensing,Central,Open,Medium,35,12,True
+REC01911,Citizen Feedback,East,Closed,Low,38,8,True
+REC01912,Programme Support,North,Pending,High,3,9,False
+REC01913,Citizen Feedback,Central,Closed,Critical,42,12,True
+REC01914,Programme Support,East,Closed,Low,56,10,True
+REC01915,Programme Support,West,In Progress,High,59,3,True
+REC01916,Grant Administration,Central,Pending,Critical,6,6,False
+REC01917,Licensing,Central,Closed,High,55,13,True
+REC01918,Case Management,South,Closed,Low,48,7,True
+REC01919,Case Management,West,Pending,Low,49,4,True
+REC01920,Inspections,North,Open,Low,19,3,True
+REC01921,Programme Support,East,Open,Medium,3,10,False
+REC01922,Case Management,South,Closed,High,18,8,True
+REC01923,Grant Administration,East,Closed,Medium,39,7,True
+REC01924,Programme Support,North,Open,Low,9,11,False
+REC01925,Grant Administration,North,In Progress,Critical,52,13,True
+REC01926,Case Management,Central,Pending,High,12,13,False
+REC01927,Case Management,North,Pending,Medium,5,4,True
+REC01928,Inspections,East,In Progress,High,3,12,False
+REC01929,Case Management,West,In Progress,Critical,11,10,True
+REC01930,Programme Support,West,In Progress,Medium,57,13,True
+REC01931,Programme Support,Central,In Progress,Low,30,12,True
+REC01932,Programme Support,East,In Progress,Medium,4,11,False
+REC01933,Inspections,East,In Progress,High,5,3,True
+REC01934,Inspections,North,Pending,High,1,9,False
+REC01935,Case Management,East,In Progress,High,27,10,True
+REC01936,Citizen Feedback,South,Open,High,28,5,True
+REC01937,Citizen Feedback,North,In Progress,Low,29,6,True
+REC01938,Inspections,South,In Progress,Medium,18,5,True
+REC01939,Case Management,Central,Pending,Low,12,9,True
+REC01940,Citizen Feedback,West,Pending,Low,13,11,True
+REC01941,Case Management,Central,In Progress,Low,41,5,True
+REC01942,Case Management,West,Pending,High,2,8,False
+REC01943,Case Management,Central,Closed,High,37,10,True
+REC01944,Licensing,East,Pending,High,45,8,True
+REC01945,Programme Support,South,Pending,Medium,16,4,True
+REC01946,Case Management,West,Pending,Critical,48,9,True
+REC01947,Licensing,North,Pending,High,24,4,True
+REC01948,Inspections,South,Open,Medium,35,4,True
+REC01949,Citizen Feedback,North,Open,High,22,4,True
+REC01950,Programme Support,South,Open,High,36,13,True
+REC01951,Citizen Feedback,South,In Progress,Low,11,3,True
+REC01952,Programme Support,Central,In Progress,Low,55,13,True
+REC01953,Citizen Feedback,West,Closed,Low,58,3,True
+REC01954,Programme Support,West,Open,Medium,46,9,True
+REC01955,Citizen Feedback,South,In Progress,Critical,29,7,True
+REC01956,Citizen Feedback,East,Pending,Critical,35,13,True
+REC01957,Citizen Feedback,East,Pending,Medium,48,5,True
+REC01958,Citizen Feedback,North,Open,High,54,3,True
+REC01959,Inspections,North,Closed,Medium,15,13,True
+REC01960,Case Management,Central,Closed,High,31,12,True
+REC01961,Grant Administration,South,Pending,Medium,42,8,True
+REC01962,Licensing,North,Closed,Medium,41,13,True
+REC01963,Grant Administration,North,Open,Medium,43,3,True
+REC01964,Grant Administration,South,Pending,Critical,16,11,True
+REC01965,Programme Support,Central,In Progress,Low,10,4,True
+REC01966,Case Management,North,In Progress,Medium,49,3,True
+REC01967,Programme Support,Central,Closed,Critical,32,9,True
+REC01968,Case Management,West,Pending,Low,51,8,True
+REC01969,Case Management,Central,Pending,Low,2,8,False
+REC01970,Citizen Feedback,East,In Progress,Medium,24,7,True
+REC01971,Inspections,East,Pending,High,23,13,True
+REC01972,Citizen Feedback,Central,Pending,High,2,6,False
+REC01973,Inspections,East,Pending,High,38,13,True
+REC01974,Programme Support,West,Closed,Medium,31,6,True
+REC01975,Inspections,South,Pending,High,51,5,True
+REC01976,Programme Support,East,Open,Critical,40,12,True
+REC01977,Grant Administration,East,Closed,Critical,26,10,True
+REC01978,Grant Administration,Central,Pending,Critical,29,9,True
+REC01979,Inspections,West,Pending,Critical,3,11,False
+REC01980,Inspections,South,Open,Low,58,3,True
+REC01981,Programme Support,Central,Closed,Critical,14,9,True
+REC01982,Citizen Feedback,Central,In Progress,High,25,12,True
+REC01983,Programme Support,West,In Progress,Medium,48,6,True
+REC01984,Citizen Feedback,South,Closed,High,1,9,False
+REC01985,Grant Administration,West,Pending,Critical,53,3,True
+REC01986,Case Management,South,Pending,Low,3,7,False
+REC01987,Inspections,West,In Progress,Critical,54,5,True
+REC01988,Citizen Feedback,Central,In Progress,Medium,26,7,True
+REC01989,Programme Support,Central,In Progress,High,18,6,True
+REC01990,Grant Administration,North,Open,Medium,9,4,True
+REC01991,Citizen Feedback,East,In Progress,Medium,38,13,True
+REC01992,Programme Support,West,Open,Medium,23,6,True
+REC01993,Inspections,North,Closed,High,21,5,True
+REC01994,Inspections,East,Pending,Critical,57,3,True
+REC01995,Licensing,West,In Progress,Medium,1,12,False
+REC01996,Case Management,South,Pending,High,21,10,True
+REC01997,Licensing,East,Pending,Low,27,7,True
+REC01998,Grant Administration,Central,In Progress,High,42,6,True
+REC01999,Citizen Feedback,North,In Progress,Low,59,12,True

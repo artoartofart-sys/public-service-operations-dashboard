@@ -1,0 +1,4 @@
+record_id,service_line,region,status
+REC001,Case Management,North,Open
+REC002,Citizen Feedback,South,Closed
+REC003,Grant Administration,East,In Progress
