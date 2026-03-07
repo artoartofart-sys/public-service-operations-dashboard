@@ -1,26 +1,38 @@
-import os
-import sqlite3
-import subprocess
-
-# Ensure database exists
-if not os.path.exists("data/gov_ops.db"):
-    subprocess.run(["python", "generate_data.py"])
-    subprocess.run(["python", "load_to_db.py"])
 import streamlit as st
 import pandas as pd
 import plotly.express as px
 import sqlite3
 from io import BytesIO
+from pathlib import Path
 
 st.set_page_config(
     page_title="Public Service Operations Command Centre",
     layout="wide"
 )
 
-# Connect to database
-conn = sqlite3.connect("data/gov_ops.db", check_same_thread=False)
+DB_PATH = "data/gov_ops.db"
+CSV_PATH = "data/raw/gov_operations.csv"
 
-# Load base data
+
+def ensure_database():
+    Path("data").mkdir(exist_ok=True)
+    conn = sqlite3.connect(DB_PATH)
+
+    table_check = pd.read_sql(
+        "SELECT name FROM sqlite_master WHERE type='table' AND name='operations';",
+        conn
+    )
+
+    if table_check.empty:
+        df_seed = pd.read_csv(CSV_PATH)
+        df_seed.to_sql("operations", conn, if_exists="replace", index=False)
+
+    conn.close()
+
+
+ensure_database()
+
+conn = sqlite3.connect(DB_PATH, check_same_thread=False)
 df = pd.read_sql("SELECT * FROM operations", conn)
 
 # Derived analytics
@@ -257,5 +269,4 @@ with tab4:
         data=filtered.to_csv(index=False).encode("utf-8"),
         file_name="filtered_operations_data.csv",
         mime="text/csv"
-
     )
