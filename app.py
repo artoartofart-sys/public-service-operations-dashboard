@@ -1,3 +1,11 @@
+import os
+import sqlite3
+import subprocess
+
+# Ensure database exists
+if not os.path.exists("data/gov_ops.db"):
+    subprocess.run(["python", "generate_data.py"])
+    subprocess.run(["python", "load_to_db.py"])
 import streamlit as st
 import pandas as pd
 import plotly.express as px
@@ -249,4 +257,5 @@ with tab4:
         data=filtered.to_csv(index=False).encode("utf-8"),
         file_name="filtered_operations_data.csv",
         mime="text/csv"
+
     )
